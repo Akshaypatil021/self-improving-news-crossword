@@ -1,0 +1,19 @@
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+
+# Python cache & virtualenvs
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Local news cache (auto-fetched on run)
+data/news/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log

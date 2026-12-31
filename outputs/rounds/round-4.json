@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-26",
+  "grid": [
+    "#########",
+    "#C#####F#",
+    "#R#T##PIT",
+    "#U#I#K#L#",
+    "#STADIUM#",
+    "#H#K#N###",
+    "##SONG###",
+    "###L#####",
+    "###ALPINE"
+  ],
+  "words": [
+    {
+      "answer": "CRUSH",
+      "clue": "Tragic crowd surge at a show",
+      "topic": "current_affairs",
+      "source": {
+        "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+        "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+        "published_date": "2026-12-26"
+      },
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 2
+    },
+    {
+      "answer": "FILM",
+      "clue": "Medium honoring the Borinqueneers",
+      "topic": "entertainment",
+      "source": {
+        "title": "'The 65th' film honors Puerto Rico's Borinqueneers",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTEtlbEhTZk4yWGhpNnJUT2x0S3FpUDd2aEVnS1ptMjBUZFZ6MnFQWnRjNHdENGtaeVNLZUo0WGVZdDdyX0ZDbm1nRE9iMGZ3RzIyNXppeFN4UTBQNzFIcG5rQk45dHdfZFh4ODA4YWxPUU1PcmJUVUdPcWk3R0lJZ1VJUks1alhiMVh3bG41VW9CTUgwQUswczdB0gGfAUFVX3lxTE1pNEVsUmt3Rm01Q2psUHFkdXlkUE9nRmdFeFBQSW5CQ3RkeEtRVmFmNFZpVWktOGFVTEZLdEl6UGxxTTFuQ2RzZ0ZqVzdmWk95RV9FOF9JNzdLQmZWYnpXOXl0Ym1fR0RqaDluTmN1YXZVcVZYLW14WVBLYjRXUE8tWEpJVXdyMzBiTnhUcUl3T0dFUTF4ZFNOaG5aQ3JkNA?oc=5",
+        "published_date": "2026-12-26"
+      },
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 8
+    },
+    {
+      "answer": "TIAKOLA",
+      "clue": "Rapper whose concert venue saw a tragic rush",
+      "topic": "current_affairs",
+      "source": {
+        "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+        "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+        "published_date": "2026-12-26"
+      },
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 4
+    },
+    {
+      "answer": "PIT",
+      "clue": "Stop window calculated by racing teams",
+      "topic": "sports",
+      "source": {
+        "title": "How Do Formula 1 Teams Calculate the Perfect Pit-Stop Window?",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOGZNbkM0blVUQ1RqYnh1OThlQTRJLVotd0NiaG5mZW53MU11MGxxUGlmeVlKMElCUW5Ibk9JekNYZzdzT0gyOGExeDJUNnBpd0xWTTI3djFDdTlsVVBfbktCRXd6NVowbnJGMHI2NGZoTmdVZGE5WTFKdTF5UHphUnJGVVN0Vks0dER4SkVR?oc=5",
+        "published_date": "2026-12-26"
+      },
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 7
+    },
+    {
+      "answer": "KING",
+      "clue": "Bollywood blockbuster starring Shah Rukh Khan",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
+        "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
+        "published_date": "2026-12-26"
+      },
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 6
+    },
+    {
+      "answer": "STADIUM",
+      "clue": "Military venue in Yaounde",
+      "topic": "current_affairs",
+      "source": {
+        "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+        "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+        "published_date": "2026-12-26"
+      },
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2
+    },
+    {
+      "answer": "SONG",
+      "clue": "Track capable of messing up an algorithm",
+      "topic": "entertainment",
+      "source": {
+        "title": "One song can ruin your entire Apple Music algorithm & there needs to be a fix",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdXNMeWNaTnlhc0VvOU03WDBPYUU2QkxtY0JCaE9hSlpReFo2R0dFY0hRMnVKNEVsOEhZNUd3eHNhR1J0RU04T09WSlZNWlRqaU55bzlGNDl0ZDVGbHU1dU5Yd2dOY1hlRl9qT0piZk00eWRXQTc3bzY4ZGVwM19YSTM3V3lrQ01nVDR1SGRSTzZrQmtQODJRaFMxQ3BoMlBlNGJZcUczS1RGQ0NfdVRtT2pvZGpJR0VGSWc?oc=5",
+        "published_date": "2026-12-26"
+      },
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3
+    },
+    {
+      "answer": "ALPINE",
+      "clue": "F1 constructor reviewing its year",
+      "topic": "sports",
+      "source": {
+        "title": "END OF YEAR REPORT: Alpine’s best and worst moments from 2026 and driver head-to-heads",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObmVEckdpVnNyWUFJdWh2V0loTjhoREpQbkFGTkxNOThrRUxUUTZpV01wa3l5WW5iSzU4ZWgxbHIwTkYtRHFobDhKb0N6V1lubFFGUFhoWjlJVWNzU0RkNDZmcVZ0VTQ5UHdSQlN6Tm1tQ1U1d2x0Q1ZXQm4tR2F3cmZfTUd3UU5FNWpSLXpTMW9OcFdhNXZNTmZXNG1VUHIwV0V0dURJWXNxeWVGMXdieUhrT29zSGlLTU9sNThIWE5vczZhdHF4bWxOT3RPTFJjeFhlcS1nWVljOC1kbzlfM2llaw?oc=5",
+        "published_date": "2026-12-26"
+      },
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "PIT"
+        },
+        {
+          "word": "8A",
+          "guess": "ALPINE"
+        },
+        {
+          "word": "1D",
+          "guess": "CRUSH"
+        },
+        {
+          "word": "3D",
+          "guess": "TIAKOLA"
+        },
+        {
+          "word": "2D",
+          "guess": "FILM"
+        },
+        {
+          "word": "7A",
+          "guess": "SONG"
+        },
+        {
+          "word": "6A",
+          "guess": "STADIUM"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "FILM"
+        },
+        {
+          "word": "7A",
+          "guess": "SONG"
+        },
+        {
+          "word": "1D",
+          "guess": "CRUSH"
+        },
+        {
+          "word": "3D",
+          "guess": "TIAKOLA"
+        },
+        {
+          "word": "4A",
+          "guess": "PIT"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "ALPINE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "CRUSH"
+        },
+        {
+          "word": "3D",
+          "guess": "TIAKOLA"
+        },
+        {
+          "word": "5D",
+          "guess": "KING"
+        },
+        {
+          "word": "6A",
+          "guess": "STADIUM"
+        },
+        {
+          "word": "4A",
+          "guess": "PIT"
+        },
+        {
+          "word": "8A",
+          "guess": "ALPINE"
+        },
+        {
+          "word": "7A",
+          "guess": "SONG"
+        },
+        {
+          "word": "2D",
+          "guess": "FILM"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-30",
+  "grid": [
+    "##LANDO##",
+    "P###E####",
+    "U#NABC###",
+    "R#S#R##G#",
+    "DRAMA##A#",
+    "U###S##M#",
+    "E###K##B#",
+    "###MADRID",
+    "#######T#"
+  ],
+  "words": [
+    {
+      "answer": "LANDO",
+      "clue": "Racing driver honored by the monarch",
+      "topic": "sports",
+      "source": {
+        "title": "LANDO NORRIS RECOGNISED IN THE KING’S NEW YEAR HONOURS",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOHlSOW1yM2pSQWRkTTZ6a0JPNFVzd3l5RzRkT1pwU2FqdE94NVdUNEw0ZHQxSXZxdWN4aU5yOGd1dVBYT19ua2NJSTQtNXJWU0RpWnJqc3R5eXBCSnlwTjBOeTh2NDdnTFE4VnBfaEFxNU1ZM0c4RGIyR2g2U0NxZFhEck9VbTkwUWJKRmFWUjJ0R1FSUFE?oc=5",
+        "published_date": "2026-12-30"
+      },
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3
+    },
+    {
+      "answer": "NEBRASKA",
+      "clue": "State capitol revising rules for reporters and security",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Legislature considers ‘expedited’ Capitol security for lobbyists and reporters, revises media policy",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNV0FzZDBjVGE2cXlod2UyRFVrcUtXeVlHdWFPRVNVSnJhbjRlSndIUHdWazlUeGhKa3JUOU42U29MOEI4d0c3ODEwRmJIc3RBR0hzRDFxUWFmRms5MWo0Mm9CMk51eHBMdTdmNVNOMlEtODh3TDVTLVF1WU5WdnZaS3dBVmV5N2xDSzFwREt1N04xWkxvYWlpN1Z0YkhGNnhnblpxZktwTUdyWExFNUNQcVIyRDRQYWVLWGJwOG4ycUstRUZKQTBrWVc5bFRQTEI2ZXprdA?oc=5",
+        "published_date": "2026-12-30"
+      },
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5
+    },
+    {
+      "answer": "PURDUE",
+      "clue": "Big Ten basketball squad squaring off against USC",
+      "topic": "sports",
+      "source": {
+        "title": "Purdue Men’s Basketball: How to Watch Purdue (8-6, 1-1) vs #15 USC (13-1, 2-0) & Fan Discussion",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNN1RkMHZKZG1leEp4NXhwbXBxX2MxTDQ4WmxKLTZQUkEzekh0ZTZyajdEdzFQSXc5d1dQZXBIelNxRDQxTjVYaU1lcVdnbXRjZWh2RExZbWtuSG9vY1I2WVlyMktWbzhJRDk2S0ZOWEFISGRJMnc0NHpDSTMtTndjRHhINS01RGJuSkJWT0YxTlhxNnRKWjFGWFB4STRoR1ktdUpUbUM5QmdUN2xaejF6cDE3ZWNCRzF6NmdaOE40Z3VzeUZmQXFDakFnc2RmOVVpeXFrUzUyTV9VMkph?oc=5",
+        "published_date": "2026-12-30"
+      },
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 1
+    },
+    {
+      "answer": "NABC",
+      "clue": "Division III tournament host organization for hoop action",
+      "topic": "sports",
+      "source": {
+        "title": "CU Men's Basketball Preview - at NABC Division III Tournament (January 1-2)",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSVlKaGxNaHN5SzdOWjkyOFh6SEFWcHFlVk0zR1BQRFhaYkxSVWN2RmVOeG14SGJlNU5tejRiaHRnRGVTeFRQU1JsWTRVT01Xb2VMY2F0N2pwMlgtVlRiS2htbUlIWVR4d0FFVzdETExUNU4zaXVpZExnb0daS2dSSUhjTVFhTndGb195UnlfSDNDSTJjODNqUVFkWldPNno0cVFONFVpN0dVRl82U0MtYVhkTW5lUU1uTE81Q2RR?oc=5",
+        "published_date": "2026-12-30"
+      },
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 3
+    },
+    {
+      "answer": "NSA",
+      "clue": "Security agency issuing joint guidance on quantum-era cryptography",
+      "topic": "current_affairs",
+      "source": {
+        "title": "USG Follow-Up Joint Statement on Post-Quantum Cryptography",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOXzFDRGFXQ1cyRnkwRVlwcVZneE5iUzJ3ZXlEcjZQUTB3eTBOZHJOSmczSUlsQ05oWVZlRGtaZDZVaFFyNjFMVmdVNjZrSG1WRVRPX2xhVElQR3o1Ti03X01UMEE5SjBRUXdSU2JnOFpZdkZScXUwRU9XRDJpMXdmdlJJdU1ob2dwYkVYd2NzSmVMaFR3S0J1X0RweFdLZ0pvTHJVN3A2TThvclhUUFBQWHlDMFc3LXdaNkcweWJZQVh2dGN1U2NNR09acHpuQ09jY3dnSElpYzQ2MTFaOTVvUTRBcGRJZw?oc=5",
+        "published_date": "2026-12-30"
+      },
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 3
+    },
+    {
+      "answer": "GAMBIT",
+      "clue": "Strategic chess-themed cinematic role slated for casting",
+      "topic": "entertainment",
+      "source": {
+        "title": "Movie Roles Casting In 2027: Bond Girls, Gambit, 'Call Of Duty' & More",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR2lYdnc2WWRtMWU0UW9POXJMQ25WWkxRZTlFaTBmeGlzazVLeWw3Wk02NE9CZHZYem44dm9mMzBMVkp2VVVTRW1STHFDc1EySm1IYURhMjBJUnFHWGZsb25nY0xrWDhwZ0lBQmt5Vld1aUlvcFBhenlfZ0RscTJCUUdFX2pnY0k4cXFB?oc=5",
+        "published_date": "2026-12-30"
+      },
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 8
+    },
+    {
+      "answer": "DRAMA",
+      "clue": "Feature film streaming as part of the best movies of the year",
+      "topic": "entertainment",
+      "source": {
+        "title": "Best Movies of 2026 Now Streaming: 'Obsession,' 'The Drama' and More",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9icElhUnB6NzlkX3NqT1ZCbDVGbEJfMy0yOHVSSDRhX2g5dDNuX1VubnVSWUlaSEpMRFRDUTNrLXZlX2tqa3o2VHRKOEhmZU92eE1faXFIZDVxQWxEOWNlTE1NaDZXLVU?oc=5",
+        "published_date": "2026-12-30"
+      },
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1
+    },
+    {
+      "answer": "MADRID",
+      "clue": "Spanish capital hosting the historic motorsport exhibition",
+      "topic": "sports",
+      "source": {
+        "title": "World’s first official Formula 1 Exhibition opens in Madrid with a host of incredible displays",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbEFPaXNtLV9VbmRJZ2hxNW4wemRtVWI0ZjJ2WjF5SkFvcEVnU0p6NTVvT25Hb2lwUkFGMVdMcHlkU21MbUdIZUZpeE92cHF6X2lTcDc1NEMwcVduRjBHRkdrMnVNdElPX2kzaDNlZXhuRTJBeUNycnVZWHNTUHhJanNPTC1mWUxVdXNoMHFLM2N4ZWZQTzZERVJ6Qy1SR05pZkFZX1ZFeHlMSUJud3lwalZJa2FpWFktd2N4X1NNaExhRnljTHlRU0FLY1RyemxMRWlJU1h6WTdZdw?oc=5",
+        "published_date": "2026-12-30"
+      },
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 4
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "NORRIS"
+        },
+        {
+          "word": "7A",
+          "guess": "MADRID"
+        },
+        {
+          "word": "3D",
+          "guess": "PURDUE"
+        },
+        {
+          "word": "4A",
+          "guess": "NABC"
+        },
+        {
+          "word": "5D",
+          "guess": "GAMBIT"
+        },
+        {
+          "word": "4D",
+          "guess": "NSA"
+        },
+        {
+          "word": "6A",
+          "guess": "DRAMA"
+        },
+        {
+          "word": "2D",
+          "guess": "HONOLULU"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 0
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "NORRIS"
+        },
+        {
+          "word": "3D",
+          "guess": "PURDUE"
+        },
+        {
+          "word": "4A",
+          "guess": "NABC"
+        },
+        {
+          "word": "4D",
+          "guess": "NSA"
+        },
+        {
+          "word": "5D",
+          "guess": "GAMBIT"
+        },
+        {
+          "word": "6A",
+          "guess": "DRAMA"
+        },
+        {
+          "word": "7A",
+          "guess": "MADRID"
+        },
+        {
+          "word": "2D",
+          "guess": "NEBRASKA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

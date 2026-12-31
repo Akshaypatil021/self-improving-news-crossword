@@ -1,0 +1,236 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-28",
+  "grid": [
+    "#M#SERBIA",
+    "#C#####R#",
+    "#L#T###A#",
+    "CAMEROON#",
+    "#R#S#####",
+    "KENTUCKY#",
+    "#N#I#C###",
+    "###N#TORO",
+    "###G#V###"
+  ],
+  "words": [
+    {
+      "answer": "MCLAREN",
+      "clue": "Constructor reflecting on a mixed year of highs and lows",
+      "topic": "sports",
+      "source": {
+        "title": "END OF YEAR REPORT: McLaren’s best and worst moments from 2026 and driver head-to-heads",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPS3FIZ2NOQWR6RXNtQ1R5T1JGVFFrMnVFSVk1N1UyaU12UnFIVUpCaldKVHhQcjlvelpyS1BlUHE3Wmg2NWJPOW9nTEp6RkxMOVFEaks5N1BkdXBuQmI1YUZZeWRfcmNPRU5lMEVYZVVNaEdaU3RkeVlUV0M0SGVKZDhucnp0V3ZqVVpKWU15MV9mT2V0ZnQ4UzJWMnRMelhDbzlHclcwQ1U3ZWFKVW9vYVNLRlRaNVY5eG5FTnMtLXJjdUtZd2dxTHpCcGZ2RGJNYURxNV94R2h5MHRYbHlwOERZYjh3QQ?oc=5",
+        "published_date": "2026-12-28"
+      },
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2
+    },
+    {
+      "answer": "SERBIA",
+      "clue": "European nation where a youth-driven civic wave claimed an electoral win",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Serbia's student-led movement declares victory in presidential election",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56UWxRMUhLdGUxWXQ5LVljM2U2TmpyNUVKeF9FU1ZNNC1sVFJ0OVVjVkVnSk85UXREVGh5THpQTFlkVk5XWFhlZXdPRUhQV0hiRDFobklwZ3JFOWc?oc=5",
+        "published_date": "2026-12-28"
+      },
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 4
+    },
+    {
+      "answer": "IRAN",
+      "clue": "Middle Eastern nation shaped by shifting socioeconomic protests",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Historian on how protests and the economy have changed Iran",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPckhIZHNxNTdEWFJTUWV3UnpRdUZLMHozQUp5ZmJ3eHFuUGpQMl84bllORmU4NFRSWGZLczV0d0dQNi1iSklwS1B1bWg1TnNib0w2ZHFaSHBrdzNheVMzeVgzLVAwT3Y1d3Zob0xoUEtiMGtPaEhYc0pxUXNTZlloUFlIYzVxa2dEMjVoZm9OcmNNbHF0VFNwRWFnenNKYUFFMENqUEJDQQ?oc=5",
+        "published_date": "2026-12-28"
+      },
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 8
+    },
+    {
+      "answer": "TESTING",
+      "clue": "Pre-season track sessions where teams stretch their machines",
+      "topic": "sports",
+      "source": {
+        "title": "Verstappen ‘very happy’ as Red Bull go faster and further than rivals on Day 1 of testing",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaHhfZ2xUUFlrTGxwR1AyOFI4N3NNQXFVVDhQeHRSMUR0SG5LYUJnSTRSY2pPN0tWYU5QSlA2X05DRFNxN3BERkNsaWlOM3I1cjl5OE9LNjVtdFpRek5FMS1VcGdnWFdxcFlab3E1MjZTWUM2dXI1NFoyWjlTQldpRUFZS1dMMk5IME41Rl9rbEZhZjY2X0JDZjVVOEF3MnJUenR4M05KcTZCaEtmV0RrRmVxRUVRWTlHX0hoLS1pMXFnaHg1b2hzOV9RTzZxQVpKT3RtLVR1Wkl4RmtvcGc?oc=5",
+        "published_date": "2026-12-28"
+      },
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 4
+    },
+    {
+      "answer": "CAMEROON",
+      "clue": "Nation where organizers faced detention following a tragic event",
+      "topic": "entertainment",
+      "source": {
+        "title": "Cameroon detains rap concert organizers after crowd crush kills 21",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNGRBajQzZGdFeE43RS1maWpfd2pBczF5dWptMnJWY2kzVWM5eGlnUDVsV2JpS1ozOHJvQkJ0SjZQVUZ5d0RHeVJ1U2lTLWN2OXBfZ19xbzVSWTlOZFJPSnpRNXNxZ0RfWVFraUZZcEJTYVVXSXVIUE1FT1cxVy1MeVVCVlNadkh5NGJ5d3pQQWQtOVZNUDlVdEtsTzZkOU5TWkIxWTJFcHV0azhzUzBKU0pnb3BOdw?oc=5",
+        "published_date": "2026-12-28"
+      },
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1
+    },
+    {
+      "answer": "KENTUCKY",
+      "clue": "State whose team squares off in a notable postseason gridiron clash",
+      "topic": "entertainment",
+      "source": {
+        "title": "Music City Bowl Public Safety Info 2026 — Penn State vs. Kentucky",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbkNmR1poaXkzamFWNXBtV01mYWZaVFRWQjlKb2ZKelJRTVhzbzAtS3l6RHVKNTBlWUdIem04V2JZOE12NklfWXhwbUpnYkVROFU2S0ctYTZibUoxaWJ5SUpZeWRNTmdIczV2MF9mc1VPTm5VaEYyV2h1RmNreUdadUptLUlqeG5FaVFOdy1QYS1iZzVaNnNHTVlyVUE4MU5Bb0M2S1dCSFZOaTc5YzVVNnZB?oc=5",
+        "published_date": "2026-12-28"
+      },
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1
+    },
+    {
+      "answer": "CCTV",
+      "clue": "Broadcasting partner striking a multi-year media alliance",
+      "topic": "sports",
+      "source": {
+        "title": "Formula 1 and CCTV strike new multi-year partnership",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPLWRPTnJZU3Q0TVo3RVJrZzhDSEQ4VnptVGNJNEhlWS03TlVheDV3U0Z4a0Jmci1YUWRwdTl4aFhGSUR3NE1sLUhxU0FtakdPcU96dnllUm9GNEdRbDNrZHY3V1FURmp5SkNjNFdqbUp0a1NDS1ZILS12bjYtbXhNWk5iNlNFdHZ6Wk1vVXNVSktNaXNKUGRDV0tVSnlpTzF2QlQzQWJoNkNhaWpBZ29FQ2ZFbWVFOE5GaHluQ05UTTNwWU5RZnBJeXNPejA5LUxpV29GcC1PQmVxdw?oc=5",
+        "published_date": "2026-12-28"
+      },
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 6
+    },
+    {
+      "answer": "TORO",
+      "clue": "Former junior racing squad on the circuit",
+      "topic": "sports",
+      "source": {
+        "title": "Kvyat on Canada: ‘An absolutely perfect day’ for Toro Rosso | Formula 1®",
+        "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOQldvanBySkZJYVFDZGg2QmROSkFERzdvWkVCd0lrV0tNejc4RGkyTmNHLWxCdnFtUGdYY2tjaXdfRG9TdXFQWHVjdk82VWFLSnE1bnBzUXZCTklodjVleGdfQmltdzhPOThXNm1uVkJUX3E4UGNEUW9RdXNTbGNEWDlZYjhqcXN1TlVNNndmYnpxc0p0LUVOb1lEZ0d3dDg2NWx5cnZHYVlGYXU5OVRPS1NzOHBLVU1UbmluUTktQjg0RnpacWg4MkZlYUlGQ3Y3NEV0c0t2bHg2Q1BwMC1sY1F3N2xIWkg4VE91TXBobjlfVnNCVlJvSlB3ZWowSmxUWHJnMkxlVDBmcGQ4ZXVvRFJtLVRCODhnQlROdV9Ddw?oc=5",
+        "published_date": "2026-12-28"
+      },
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 6
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MCLAREN"
+        },
+        {
+          "word": "4D",
+          "guess": "TESTING"
+        },
+        {
+          "word": "7D",
+          "guess": "CCTV"
+        },
+        {
+          "word": "8A",
+          "guess": "TORO"
+        },
+        {
+          "word": "2A",
+          "guess": "SERBIA"
+        },
+        {
+          "word": "3D",
+          "guess": "IRAN"
+        },
+        {
+          "word": "5A",
+          "guess": "CAMEROON"
+        },
+        {
+          "word": "6A",
+          "guess": "KENTUCKY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "CAMEROON"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 1
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "SERBIA"
+        },
+        {
+          "word": "5A",
+          "guess": "CAMEROON"
+        },
+        {
+          "word": "7D",
+          "guess": "CCTV"
+        },
+        {
+          "word": "3D",
+          "guess": "IRAN"
+        },
+        {
+          "word": "4D",
+          "guess": "TESTING"
+        },
+        {
+          "word": "6A",
+          "guess": "KENTUCKY"
+        },
+        {
+          "word": "8A",
+          "guess": "TORO"
+        },
+        {
+          "word": "1D",
+          "guess": "MCCLAREN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

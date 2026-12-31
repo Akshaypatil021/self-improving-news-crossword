@@ -1,0 +1,212 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-23",
+  "grid": [
+    "####P####",
+    "###WALSH#",
+    "#F##T####",
+    "#R##R#M#E",
+    "#ALPINE#G",
+    "#N##O#D#G",
+    "#C##T#I#E",
+    "TEXAS#N#R",
+    "#####HAAS"
+  ],
+  "words": [
+    {
+      "answer": "PATRIOTS",
+      "clue": "New England professional football team entertained by university musicians",
+      "topic": "entertainment",
+      "source": {
+        "title": "A magical night: MIT music ensembles perform for the New England Patriots and their fans",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdUVKejFwRnZfMHpyVXROWld6WHU1dE5TRUxDZzh0UEdNVnAyTzMwdWh6SHNoQkJEMnJOb0trRHJCWXFvX0t3NVFtWjM4OGxuMGM1MjlHYmhIN3A4Wm5YNEdEcTB2ZFJSMC1ibWRRcnJzc2RmbnB0Nld3UU9kX3hsR1N4OFlGN3V4Q0x5WjBzbHAySXF3azFv?oc=5",
+        "published_date": "2026-12-23"
+      },
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5
+    },
+    {
+      "answer": "WALSH",
+      "clue": "Official highlighting public land availability for future nuclear energy growth",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Walsh Highlights Federal Land as Launchpad for Nuclear Growth at Summit",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYjYzYWRUa25Cb25TRjNvOVhBWDVmMjcxanFoVXlYWjg1U2t4LU1aeFFFbUJPTVpEcUZDWHBhelJKUlRTMm1IVDVkUEpLNFNrZEU0VFo5LXJtRjBWVk5JdDI5MHZJT2IwaWE3VHp4V3pMTjY3b01tWmotOEVUVTN6anQwWUl3bm1yOUtMb0xULWpiQ3FDc2NfNExnM2JzZw?oc=5",
+        "published_date": "2026-12-23"
+      },
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 4
+    },
+    {
+      "answer": "FRANCE",
+      "clue": "European republic that moved its upcoming presidential contest up by a week",
+      "topic": "current_affairs",
+      "source": {
+        "title": "France advances 2027 presidential election by a week",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd3RydV9EckZIc2dOa0xuTnpNMWszbTRvSWJRdWx3WGZkd09mWnk0SkVqdW5aWVdMdWJ5YlIxMjNwbWg1bkc2dWU4MFdqem0wS09qdnBwZFVPUWM0TXpwVVc5X1gwYzFEak1tSjFZOW16WEl6Wm1lR3hpelBiRmIyc3ZJeTBNWDdVSXMzMGM3R1RtUWVnbEE?oc=5",
+        "published_date": "2026-12-23"
+      },
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 2
+    },
+    {
+      "answer": "MEDINA",
+      "clue": "Ohio municipality where a seasonal holiday feature film was recorded",
+      "topic": "entertainment",
+      "source": {
+        "title": "Lifetime holiday movie filmed in Chardon and Medina features local seventh grader",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbTB4NjE0TUxPeHRQX1l6dEZLc0dyVElLV3J3ellkVFc0MkZQdXFWcDFVYnNwSDdpRHF0eUdUNUw3V29QcTVnTzlMMG5JRW1PVVdxczNqb1Q2T3pULW9EWHlzenVjeFNCVU5jTFFmMW1CTERBTlhjb0NCRTVhRDd3aklDci1VMlpudGcwY3lMUDZ3VXc0TjhDM082M0xnNWVnem9VdVVxWkh3ZGQ1MWxtNHpnSzlrVWNOcm9Sd2UzMFBkczhwWG5oQ2NBclc?oc=5",
+        "published_date": "2026-12-23"
+      },
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 7
+    },
+    {
+      "answer": "EGGERS",
+      "clue": "Director behind a hellish and relentless horror motion picture release",
+      "topic": "entertainment",
+      "source": {
+        "title": "Werwulf Review: Robert Eggers' Hellish Horror Movie Is A Relentless Nightmare",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9oS3hyVHhpZzRhMmRqeV92a01OYW54NHBQSzVpVngydWZuUjlCNGt1OXhkRUp4dENWblZHMGV1UWl4c3gxZE5DNzdIRVF6cHpXRDliUEQxQ1A0cXZJd1NMckF3UE5mUndZUThrNzMza1UySFgyY2Qweg?oc=5",
+        "published_date": "2026-12-23"
+      },
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9
+    },
+    {
+      "answer": "ALPINE",
+      "clue": "Formula squad that announced a future season launch date alongside a luxury fashion partner",
+      "topic": "sports",
+      "source": {
+        "title": "Alpine announce 2027 season launch date as they welcome Gucci as title partner",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPR201M3BBc0pPX3RPRm5Nc3JIZ3FVUGJKQU1hZG14TnhrZ0NRalQ1Q2s4bnBLSDZORU1QNXRxdTkxM0M4UkFnX25ZN3Bfd2s3VUZHb1ItUU1UNnlqT0VGT0dvM2Z2YndDdTlzaWFvSHVvMldTZzNPNS1IQ293c1M5MjByQTF1VHZ3LWpoOHU1ZFpCWXV5amVJV29YMmZUSUhvSmNCUVVoVUhrQVVhR1dSaGdKUF9YcXFaUmgwRU1WeXpFTV95VWdpTDhRa0tYaE1pMUs3SUFVcWJibGkx?oc=5",
+        "published_date": "2026-12-23"
+      },
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2
+    },
+    {
+      "answer": "TEXAS",
+      "clue": "Southern state facing federal justice investigations over voter registration failures",
+      "topic": "current_affairs",
+      "source": {
+        "title": "DOJ investigating Texas voter registration failures",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQM3BvT18wX2QyeC1uM0JneU1TWHQ1cnl4WmFweHh2NXllQU43WGZXQlNWVWhzdEZUeFg4UnJpeXdLV2t1Q29nbnZIMENfVlk2b0VfR3lBNEl1b3NfT3ZQX1lwM1JCa3E0UGdYN1NSV1p3eWJnN25TQi1TSFM3eWx1a0dEbVZxVDh2SW1mQXdpQWF2N3RDNjRHbXZzakcyWWRwRWpDbWhudGlVOVB4aWc?oc=5",
+        "published_date": "2026-12-23"
+      },
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1
+    },
+    {
+      "answer": "HAAS",
+      "clue": "American-led constructor showing strong pace in the Middle East with a returning driver",
+      "topic": "sports",
+      "source": {
+        "title": "F1 returnee Magnussen ‘super excited’ by strong Haas pace in Bahrain",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNR2YyM0NQMUNnQ0FLaE52ZDdwMjRqVUUyZ0h0WnR4eTFqWjV0dE5KVFY3NS16aU1WVVVVNFdja1dXN1M3YzViOUZlYzVWaW5XSDd4LXhmeFNIck5qT3FfaVlCSEl2cGFROGJPTW0ybktZQk9yUWFuNmVCVExOMzNjS3A3YTdrWkl3QnY1NlZOYkNnaWtYSXFiWHZNZ1l1Sy00UXd5QXVmZkdfU1FMaWVNQUMzeE8zMlRaYnhIQjFpM19CdDJ5U1M5M2MyTmVVWkFzME83eTI4dVljNkFoWkhSUnRIVG5nZU41dF9FSA?oc=5",
+        "published_date": "2026-12-23"
+      },
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 6
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 0
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 0
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "WALSH"
+        },
+        {
+          "word": "3D",
+          "guess": "FRANCE"
+        },
+        {
+          "word": "7A",
+          "guess": "TEXAS"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

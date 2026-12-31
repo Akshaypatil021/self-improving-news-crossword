@@ -1,0 +1,220 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-27",
+  "grid": [
+    "###SONG##",
+    "HOME###C#",
+    "###R###A#",
+    "###B#S#M#",
+    "#CLIMATE#",
+    "#R#A#I#R#",
+    "#U###C#O#",
+    "#S###I#O#",
+    "#H#RACING"
+  ],
+  "words": [
+    {
+      "answer": "SONG",
+      "clue": "Musical creation that supplied an orchestral prelude to the Miami gridiron start",
+      "topic": "sports",
+      "source": {
+        "title": "2023 Miami Grand Prix introduction ceremony: will.i.am gets race day at the Miami Grand Prix off to a stunning start with an orchestral version of ‘THE FORMULA’ song | Formula 1®",
+        "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOd2xVWU1QWXQxWE5Vbi1QZzBVcDItajBsWm01SjdkMWc2NGVmSnNLczUzcGJRMUxJRDZyNzhVZ25PMm5USXVQVmVxbTB4S3pyRTE3VW1CeUNlYkpTcFVNTmdsTlkxOGVYTENLV3hZV3dvWWJwRTQ1OU44cFVxUWJhUWd2Nlg2NmladVo2VWZKWHc2eGhiakl5Vnh5UnV6Vjg1X3lSZ2hZeC1oQVFWUEt0dElIdjZFUEdrTmMyV0FyNGZXMWhDamRoSUVwSDZPaDZFdncyMkhCMnpXTTRaTlJVUUZfN1l3MS1IV2R6LWxzYzZobDgxRE91eENCTWVhT3Z6d0l2eEY0SFZqOEtGbzZtSWwyMEpyU3U3?oc=5",
+        "published_date": "2026-12-27"
+      },
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4
+    },
+    {
+      "answer": "SERBIA",
+      "clue": "Balkan ballot battleground holding votes amidst factory tragedies",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVTh1cXhtS2FfbGxnaDIzTzQzTVhNenJnLVpSMnNOWWotMXhWZ2FIZnNKOHp4U0hrYmJmLUZ6Y1NlWUxaVlFhZGpza1BmUklJV3NhcXFoNFU5X2U0dWtmVHBSOE80OVdkS2NlcG9lNF9meFdONTdKM1h2UFhOanJPM0ZDY0pEYlNhZVdHOXpvT3FFQQ?oc=5",
+        "published_date": "2026-12-27"
+      },
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4
+    },
+    {
+      "answer": "HOME",
+      "clue": "Familiar territory for a college basketball squad wrapping up its calendar",
+      "topic": "sports",
+      "source": {
+        "title": "Women's Basketball Finishes 2026 at Home, Opens Doubleheader Tuesday, 1 p.m. ET",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83SlNJbktYM2FxdEtEWURjeXhybmhVb1otQ0MydXBmdkRHeV9xR3FDb1F6TzcteUUwc0VCYUJnTHNNN21pOU9PZjVmYlNJN0l4UmREUktpQ2dmMjAxWWw1YU13?oc=5",
+        "published_date": "2026-12-27"
+      },
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1
+    },
+    {
+      "answer": "CAMEROON",
+      "clue": "Nation where a fatal concert bottleneck stunned authorities",
+      "topic": "entertainment",
+      "source": {
+        "title": "At least 21 dead in crowd crush at rapper's concert in Cameroon",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVnFBMDNteUs3MVhfSkxjTlVsY1RHeXhzRUhFcHdCSm1lMGtQbDJmeUNmR0pQRHJzRGdkVElJeGg1NzljQTNjMHFVeGtsMjdveVJFRXYweVMyUFY5N2dvOFgzT2UySzdjbE83c0RKaERkcUpwRnhBYTc2QTAzb0Y4cjZINEYwWWlRcDVpWUNEanpyeW1UY0pRV2dHMWNlTDFWajJld21LV3hoU1pNLWx1b2gzY1lZdkVS?oc=5",
+        "published_date": "2026-12-27"
+      },
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 8
+    },
+    {
+      "answer": "SAICIC",
+      "clue": "Political newcomer who claimed an unexpected presidential triumph",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb2tJcG5XNExMeU5HSi1VVy1ZWmZsMHpzalUzcnN2c3Y2dVN5U1VyVXdQTFM2UGdEY1JldkJ5bUhvemlJdzJjVlpWWVd5UkRwcVJiRkIxaGhDY0tLYklnWHZ0QW1CckR3dmluZnpVcXExYS1kUUQwU1Eza0h4OWtiLUwtelRlSnlFWkVLUXBwUDVOMnJFTjczUzRjVi1UeUpSWDYzSjhxM0tNVjNrWUZBbk5B?oc=5",
+        "published_date": "2026-12-27"
+      },
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 6
+    },
+    {
+      "answer": "CLIMATE",
+      "clue": "Global atmospheric system facing deep structural shifts and summit scrutiny",
+      "topic": "current_affairs",
+      "source": {
+        "title": "2026 in environment and climate",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94elhsZ21DbGZfYkpHQ01Lb2lTUTU2UkRkSnZmUDBxOUpXMDRUNnBkWXp6eUhBT25yRlBEN1dhMVY5eHFqS2xfTnVkc2xrcGtBUlRkRUVBNTE2MVd5cGZsSTJlZC1Pdl9PZ1BpWjJ6Qzh2X1BHTzZN?oc=5",
+        "published_date": "2026-12-27"
+      },
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 2
+    },
+    {
+      "answer": "CRUSH",
+      "clue": "Tragic surge of humanity prior to an international musical performance",
+      "topic": "entertainment",
+      "source": {
+        "title": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSGtzZ0lIY3lYLVBmVzJkVFJ4bzh2a1BZMU1oQ005YXh0NVU5azNpV1RXYUJyek8wei1LTlVXMG0zc2U1WnVYUVI1bjJ2cjBudkZzckFwajBGS3ZOU0d2VTAyTmVWbjZ6dkdfb2NBMU1oeFE1aHJzbEZKdTNjb2ZyOGZvYW4xU3JjRUt4QnhHQ0ZIajg?oc=5",
+        "published_date": "2026-12-27"
+      },
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 2
+    },
+    {
+      "answer": "RACING",
+      "clue": "High-octane motorsport pursuit tracked across global circuits",
+      "topic": "sports",
+      "source": {
+        "title": "Funniest moment and more – F1’s 2026 alternative awards",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZE1kTnJlczlFMi0tblh2RUFxM0V3RjZlU2hhT2FTVTRHWHEzRjhDRjlnbERVcDFpb1pFWUxmTEZoaTE0Umt1WHlfTG5vTlBFNzA3WUJxM21kTnM2Q1Q3YUs3UlUxb3Y1NTBRa2s4V2FtZlkxa3YxOXdfM1U5b0RyV1dlVUI5Q0FnWXFBNkI3Z3VGanphWUMtdUxJbGRObi12WTBCZzhCdWhxM0pjVkg5bVRWa2p0MEl5cXRIVll2QmNDVF9yT2pLbkhKcw?oc=5",
+        "published_date": "2026-12-27"
+      },
+      "id": "6A",
+      "direction": "across",
+      "row": 9,
+      "col": 4
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 0
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "CAMEROON"
+        },
+        {
+          "word": "5D",
+          "guess": "CRUSH"
+        },
+        {
+          "word": "1A",
+          "guess": "FORMULA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "FORMULA"
+        },
+        {
+          "word": "1D",
+          "guess": "SERBIA"
+        },
+        {
+          "word": "4D",
+          "guess": "SAICIC"
+        },
+        {
+          "word": "2A",
+          "guess": "HOME"
+        },
+        {
+          "word": "5A",
+          "guess": "CLIMATE"
+        },
+        {
+          "word": "6A",
+          "guess": "RACING"
+        },
+        {
+          "word": "3D",
+          "guess": "CAMEROON"
+        },
+        {
+          "word": "5D",
+          "guess": "CRUSH"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

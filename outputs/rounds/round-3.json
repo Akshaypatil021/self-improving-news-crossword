@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-25",
+  "grid": [
+    "##SLATE##",
+    "###E###S#",
+    "#CUBA##T#",
+    "###A#C#O#",
+    "#FINCHER#",
+    "#O#O#I#M#",
+    "#N#N#N###",
+    "#E##HAAS#",
+    "#########"
+  ],
+  "words": [
+    {
+      "answer": "SLATE",
+      "clue": "Online publication that reviewed a movie leaving audiences furious",
+      "topic": "entertainment",
+      "source": {
+        "title": "His Previous Movie Was a Surprise Blockbuster. His New Movie Is Going to Leave Audiences Furious.",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWHZqUmFlN2wtWWJGTU9TaUN4dnctZ2g4NFowOWJaZmJUTG9DNUI1YTJzY0prNTNfNUhPek11dkdFQlFFYThKSFNhS2VIZUI1by1wZHBiNC1DMlIwRGxSRkVOLVlWTUUyNVB1YlQ2bm9CM3dqMjFBVnFaMG5RTVVWNlJxbTlTbno3Z3pNdDhLY2pLQ2tRb1VzSUkwTEY2eHRVR0FPcUFn?oc=5",
+        "published_date": "2026-12-25"
+      },
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3
+    },
+    {
+      "answer": "LEBANON",
+      "clue": "Middle Eastern country where Hezbollah paused anti-government protests for Christmas",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Hezbollah pauses anti-government protests in Lebanon for Christmas",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9zOXNrRTk2YWFNMmpobWhNa2FkWHNHQk14Nll6MFVPTWJDTlhyR0xSMnVuTzM4U0QyeWFTT3NmRzZXQ2xDbi1iY1J3RVRPTW1xdlo1M1ktMGdGWENVNG4yM3loS1A0aTZoVjVYU0I4U0ZnakVDajN5Sg?oc=5",
+        "published_date": "2026-12-25"
+      },
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4
+    },
+    {
+      "answer": "STORM",
+      "clue": "Severe weather event that triggered military deployment in Paraguay",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Paraguay deploys soldiers to tackle 'climate catastrophe' after deadly storms",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQb1FTWGxvVzFKWlRjcWFIYV9hWUlUYWsxUXRKclc3YXdTMVNSNTV6ZnZJVVFERTd0OFdVaUJpcHpEVzIxekUyX2p1SFpxV3BjemlLQml0SVNsdUdHdlViR3BWNGpRRW1EbWhyaHBxT24zaFdTbHgwNS1kd3VDdGxsMTF6RkZBTVFaYmFaY2RxNnVYLWYtNGFhaENzX0UxMW9GQ20wenEwMjlLNXJqSkQyTjJwcGVPLV83NjJfeDdENlJJaE1yMUtiMQ?oc=5",
+        "published_date": "2026-12-25"
+      },
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 8
+    },
+    {
+      "answer": "CUBA",
+      "clue": "Caribbean island nation whose government has faced two years of US pressure",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump has spent two years weakening Cuba’s government. Now what?",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZzdlYnNDUjFMZ0cwdzJIYnQ1cFJVbGI5VkxzeFBfd1ZRazFzNHV4Z1lxSDdWbWdWVFhVcUt0b09OSGZWUXc5UDZZd1JjbVUySi1LMkdrMnB2cFBnMVZjbjFSLWxPcnFiTmk1Yk5QbzJ6ZVlpQk9zNXhyWmxlR0c0V09MMjhsTmkwTUt5MlEySjNraEp0VFJvQ004UW9QZWlMVHpfMGJFLTB6b181NHI4eGpGbVhlakdad194YnZzY19vMFdrVFVSdGI5cW5XUQ?oc=5",
+        "published_date": "2026-12-25"
+      },
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2
+    },
+    {
+      "answer": "CHINA",
+      "clue": "Global economic powerhouse planning to boost spending next year",
+      "topic": "current_affairs",
+      "source": {
+        "title": "China plans to boost spending next year to prop up economy",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOFZiZlVHelJNUjRra2JfazkwV2l3ZDFNUTdvZWcyMU9LUmxXMWU4NV8tSUJFbGtfdW1CWElDdVhqWkdwZnVqOF8tZUtaWENoUjBQaFJ0ZGFlbnI1NEdwX1BNSXI4eWNORlI1STNJdmJELTBjQnU4N1ozeXYwZ2hMbWtIcVdHXy0yXzcxTWtSSFFIbEhPZ1haVGpOTEZQTTdLcEt3?oc=5",
+        "published_date": "2026-12-25"
+      },
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 6
+    },
+    {
+      "answer": "FINCHER",
+      "clue": "Director associated with Tarantino on the Cliff Booth film project",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Cliff Booth’: What Did Readers Think of Fincher and Tarantino's Film?",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNelhkRnRwdmxlVVA4RVQ0ZFhNLVMzWGg1T25jSVZTaUVoSFpMMzMxOHdtbGJXeWZyZk5BZ2dEYllEeWhyQWtFTFFwS2ZrVFVPRzNPeXAtaURPNGVrNFNzcm5zM3h5Zkw1eGJDaVNzQkttR0xfYlA2Tmp0N1psU0pEMG1uUDA1cWJIOWpiWHdZc05iNWFzN09OWVU2QzVmNFl0aGp0YTdlbVl5NVh4Mmc?oc=5",
+        "published_date": "2026-12-25"
+      },
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2
+    },
+    {
+      "answer": "FONE",
+      "clue": "Abbreviation for the elite motorsport category known simply by a digit and a letter",
+      "topic": "sports",
+      "source": {
+        "title": "Lando Norris, Max Verstappen, Fernando Alonso and more – 10 of the best F1 Secret Santa gifts",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNXU2M09KTnV0NFFGV0VjSEZra0g4d0NINnh4bGV1ajhianBJbTRlREVoN2JRTWx5dXJKWXdMQ1pkUmZFT1VFaDMzLU5LbWpIdnZyMnlHT3dKTFlSODhPeVVHMUV2QVV0ZHk4QjdOalJMRFZPdmRPV19sdVhsT0ZXT3lLWG12eHNqWk5JU0Q1VFUwTGZLQTlwZzZBR2JtSGFSOS1SbzFYTGdLRGNYUmV0VksyOTRKNlZDLUhVOGI5YjUxQ0tpU05PS05pTjNxYUViV0E?oc=5",
+        "published_date": "2026-12-25"
+      },
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 2
+    },
+    {
+      "answer": "HAAS",
+      "clue": "Formula 1 team featuring in an end of year review report on 2026 driver head-to-heads",
+      "topic": "sports",
+      "source": {
+        "title": "END OF YEAR REPORT: Haas’ best and worst moments from 2026 and driver head-to-heads",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRUgyNjJHUW5tR2lSMC1ScVY0RTlmbVhGVlVxZTF1bmpoQTkyUUhkVm9yZ3l3QkhNb0xNdW14Qi1qS1dPTENuc1NuVkdXN082dzdDUXJHZGdVc1NZeGczVTZDUUtGcjFZOHk5SW9zM2pBcU93ZWttZG1tODlVdVRCSDJobjZoRlRjRkFVMldoNzlyX0I4azZnSVNlQUpOb19aV0ZDUW9KU3F1bmJEX2ZEYjlvQ2h6Ty0tWUtOc3FCX0ZGM1JmSHY3Z0RIM0lsWERHeEtlRkpkSng3a2U4TmczZQ?oc=5",
+        "published_date": "2026-12-25"
+      },
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 5
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "F"
+        },
+        {
+          "word": "7A",
+          "guess": "HAAS"
+        },
+        {
+          "word": "2D",
+          "guess": "LEBANON"
+        },
+        {
+          "word": "4A",
+          "guess": "CUBA"
+        },
+        {
+          "word": "5D",
+          "guess": "CHINA"
+        },
+        {
+          "word": "6A",
+          "guess": "FINCHER"
+        },
+        {
+          "word": "3D",
+          "guess": "STORM"
+        },
+        {
+          "word": "1A",
+          "guess": "SLATE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "FINCHER"
+        },
+        {
+          "word": "1A",
+          "guess": "SLATE"
+        },
+        {
+          "word": "6D",
+          "guess": "F"
+        },
+        {
+          "word": "7A",
+          "guess": "HAAS"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 0
+    }
+  ]
+}

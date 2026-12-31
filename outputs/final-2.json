@@ -1,0 +1,224 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-29",
+  "grid": [
+    "####TESTS",
+    "####E###E",
+    "FRENCH##N",
+    "####H#W#A",
+    "#OPEN#I#T",
+    "#B##I#N#E",
+    "#A##C#T##",
+    "#MCPAREN#",
+    "#A####R##"
+  ],
+  "words": [
+    {
+      "answer": "TESTS",
+      "clue": "Extreme sporting challenges undertaken by elite speed drivers",
+      "topic": "sports",
+      "source": {
+        "title": "Five Formula 1 drivers who have taken on extreme sporting challenges",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRl9qb24xMWZ5QkJtaTh3V21ZMmN3Z1M3NmFGMEEwV0lUVk1xUTVfQ3hGM1o3MktneWFfRWZwTkNVd3M1Q0stX2FCdm1odHhNaXkybmJLOTh2aGV4UXp3c1ZQdGd3RHd3Z3gtdXVHQ3FlVnV3MFFkX1R4RVprVDlyaC1ELVlfa290UDlFT1IwVE5xVms3OEJ5ZjZLRFpwVTFYNkNCeHJleHBiYTlOZnlvcHpycUxxRFkzM3dNdzhaSXJ4WDdKNWhPMjZR?oc=5",
+        "published_date": "2026-12-29"
+      },
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 5
+    },
+    {
+      "answer": "TECHNICA",
+      "clue": "Publication offering top picks for the best motion pictures of the year",
+      "topic": "entertainment",
+      "source": {
+        "title": "Film Technica: Our top picks for the best films of 2026",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVjJkSG0xZmMyM0xwN2JSRWY2ZmdPaUxvZUhjVmFLRHdDeHp1UnFfQ0JyZzV0czFlWWpSRTJKOFFsTnAtck9IaEp0alk3MXJHZi1JLWJmM0lQbXR4Y1lYYm83QndfTEh5OWVDdlphNG9HY2pmQTBveHgzektQMVV0eUtZZlJNcDhFdW5xYzZNWkdaTHlaU0RkQXNobw?oc=5",
+        "published_date": "2026-12-29"
+      },
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5
+    },
+    {
+      "answer": "SENATE",
+      "clue": "Legislative chamber whose southern election sparked historic scholarly reflection",
+      "topic": "current_affairs",
+      "source": {
+        "title": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTXp6WDUteXdmcGYwN3lIekVzM2JVaWo2MjVJb180eHVrZzZhNllELVBsaGFIdUlubjd0MW9IMzJqc2t6cWRVVi1ZQUgxblVUc3U2d2ZiV2NpM0VTcGZ1N0hzY2VTMXRzQjVDb3ZlVkpsNmw1VE9HMzR6Y3RoTGRNbkNqTkdFTE5UU0tXeGtVOHNMZmJtdWpCa1ZKRzRaenFUNWVTQ190Y2xjWTlEQ25mdUwtVWx2bk9xci02Ui1VU0c?oc=5",
+        "published_date": "2026-12-29"
+      },
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9
+    },
+    {
+      "answer": "FRENCH",
+      "clue": "European grand prix event returning to the Circuit Paul Ricard",
+      "topic": "sports",
+      "source": {
+        "title": "WATCH: Relive last year's French Grand Prix ahead of this weekend's return to the Circuit Paul Ricard",
+        "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQS2NISzc0emJtUDBIRTlKZEhLc1JFZW00T2JZR1Bia2g3dXlHYll3V1FDQjNaaWprTXh5bk9pYVRQMHI3VHY3dVc4cy0wYzIxTTltV3hxN0VXa2lHS3pfN3RaVU1zQXp6WGwzdFp1cXN6WDNEYXFMU0RfbGFCZExMRm05elQxVkRzUkZXOEhDaHhsazdCZ1E0MzBuWG1EaWtlZW9Oa0MxM1huMEJXZWRjamJfZGlUTmdZemsxWGlqQmQ1clZFanFmUVdwU3NmSl85SVA5d2x3MTYxRFN6WVBrUjNOZVNFZ3pxV2prc3N6Wm9VRE5iU3ptVEQ3WEhseGl3SWM5OTJ1VTcyczhqb1M2eDgyZ0I?oc=5",
+        "published_date": "2026-12-29"
+      },
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1
+    },
+    {
+      "answer": "WINTER",
+      "clue": "Cold-weather period when motorsport competitors take their annual break",
+      "topic": "sports",
+      "source": {
+        "title": "How Formula 1's drivers spent Christmas during the winter shutdown",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSW1WU0lpV0VYWjcxcURxZzlHTVZLZlA1emQ4YWVfS0tfUHFMdW9uRlQzYVJCYXYtaUZNbVhzTzdWaTIwa3QyalhGME1IcXRXcTNuWHZGNHVYQldtU2ZlakZoU1l1eW9BdjZ0NjRJVWlmSUd6dktZRzNPeVBXcnpBVnZsS3g2RlNfUE9OQ3VMdzNXTmI4S3ZMRWR4NUl5QVJGdE1MZGl4TTg1LVJTWmE5ZmRwSFVpdDZpbjhXMzJzUzIzcm82TVVfcGhR?oc=5",
+        "published_date": "2026-12-29"
+      },
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 7
+    },
+    {
+      "answer": "OPEN",
+      "clue": "Word following a popular jungle adventure movie subtitle in reviews",
+      "topic": "entertainment",
+      "source": {
+        "title": "Movie Review: ‘Jumanji: Open World’ is Stuck in Arrested Development",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBoWW5GSk93QnZBdmc2S01QdzVPYzgyZ3oxZHdmbHlZV2hWMXpSc3RpU0xLbUhXTkt4MzdhaEkwamVNeDVRUFFrNi1qak9MSlA1dGJodDZZUi1lV3ZqYTJkNDdneVJqRU5keVE?oc=5",
+        "published_date": "2026-12-29"
+      },
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 2
+    },
+    {
+      "answer": "OBAMA",
+      "clue": "Historic former political figure invoked in senatorial scholarship comparisons",
+      "topic": "current_affairs",
+      "source": {
+        "title": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTXp6WDUteXdmcGYwN3lIekVzM2JVaWo2MjVJb180eHVrZzZhNllELVBsaGFIdUlubjd0MW9IMzJqc2t6cWRVVi1ZQUgxblVUc3U2d2ZiV2NpM0VTcGZ1N0hzY2VTMXRzQjVDb3ZlVkpsNmw1VE9HMzR6Y3RoTGRNbkNqTkdFTE5UU0tXeGtVOHNMZmJtdWpCa1ZKRzRaenFUNWVTQ190Y2xjWTlEQ25mdUwtVWx2bk9xci02Ui1VU0c?oc=5",
+        "published_date": "2026-12-29"
+      },
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 2
+    },
+    {
+      "answer": "MCPAREN",
+      "clue": "Woking constructor celebrating notable podium consistency",
+      "topic": "sports",
+      "source": {
+        "title": "Norris hails ‘amazing’ McLaren performance after consecutive Imola podiums",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPc1pHUlNSaTNWMURyRmZITHQyS0tDVWRHckpzMlhCR2w1WjJMb1ZzVHhUcUtQRms2Wm5RejlTdmI1YnUwZnQtcHdWb0xSVlBabm5QSnRGVjhjMW5ja0UzVVJlUjBCRGkyN21MYVVWU1VVNTFaQ0tsQkdJSl9Iakt4WGhrSUZncWY1eFpiVkZ4VkZYVEhkT0ZiMVMyVDdDaDlnTWw1enZtbDZmNTdWMXpSME9WcTg0RnptQ0hzeGpwOFdPQ0NUQkx4WjhEY2hUZTNKN0IxWG4tQXFpTDNmNm9DVTRRTVh0ZWtXVVFFQ0ZDNEZHcndiWnc?oc=5",
+        "published_date": "2026-12-29"
+      },
+      "id": "6A",
+      "direction": "across",
+      "row": 8,
+      "col": 2
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "FRENCH"
+        },
+        {
+          "word": "4D",
+          "guess": "WINTER"
+        },
+        {
+          "word": "6A",
+          "guess": "MCLAREN"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "OPEN"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 1
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "OBAMA"
+        },
+        {
+          "word": "2D",
+          "guess": "SENATE"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-24",
+  "grid": [
+    "#########",
+    "##ECONOMY",
+    "#D#L####U",
+    "MEXICO##L",
+    "#N#M##C#E",
+    "#M#A##O##",
+    "MASTERS##",
+    "#R#E##E##",
+    "#K##GOLF#"
+  ],
+  "words": [
+    {
+      "answer": "ECONOMY",
+      "clue": "Financial system tracked for resilience and green targets",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQnlSR1F4TUg1UHdMUkFVTmRWMHlKWl95VUVlYW5oNzlHRkhPLVMyMXBRS3pXMlVlX2RXemVfaGZTV1pJNy1IZFhFbmVNcGNwWGFsVHROLXVHc3dFc2ZTWkhCNDBLSnhLaHhqeWI1WHZoeFBucEp5ZXpSTFZiNlRoNXo3TmwtcWtVSHJHOHNTSGxyNkI1QzRjd2RSNkxnWklkMnNfZm5rTWdkcmd0?oc=5",
+        "published_date": "2026-12-24"
+      },
+      "id": "1A",
+      "direction": "across",
+      "row": 2,
+      "col": 3
+    },
+    {
+      "answer": "CLIMATE",
+      "clue": "Global focus area for adaptation economy and extreme weather",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Five extreme weather events in 2026 where climate change played a central role",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPclB6UFBQZmZoU1RDOG5ySUQ1UWo5c2pTSHhaT3N6NDdTeDZWbTNyTVpfS2gtMHpmNEFoU0V3TkJfeGRhMjFHT2x1NmZTS3FTNjMwQWRicDVzYkxZTVI2d3RBdkNBZlNIazhnNkxmR3dqdTI0cjFXWlVzOGpIcmp1QWJ2SmdaRFhzYXBTbldQS0FzSTNaTG56QjhKVGIyOFJSeW92V1BVcXVrUERnaHJQOFhfeHcySG9CNjdR?oc=5",
+        "published_date": "2026-12-24"
+      },
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 4
+    },
+    {
+      "answer": "YULE",
+      "clue": "Festive log video theme popular for holiday streaming",
+      "topic": "entertainment",
+      "source": {
+        "title": "Film & TV-Themed Yule Logs: Where To Watch & How To Stream Them",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA4MG1uamxqc0xfNGx6RTV6ZVp5aGNlRjRjNFlLYVhYTUhTSWZMYjl4cVpzZEM4aVFyc0pULUI2UU5jSU5tSmNBcnQtZW1mdENFYkgzLUdkcDlwc2dKdU51Z1lRSmFtZUpPbjRMZUREdV8xdWs?oc=5",
+        "published_date": "2026-12-24"
+      },
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9
+    },
+    {
+      "answer": "DENMARK",
+      "clue": "European nation known for its aggressive green targets",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQnlSR1F4TUg1UHdMUkFVTmRWMHlKWl95VUVlYW5oNzlHRkhPLVMyMXBRS3pXMlVlX2RXemVfaGZTV1pJNy1IZFhFbmVNcGNwWGFsVHROLXVHc3dFc2ZTWkhCNDBLSnhLaHhqeWI1WHZoeFBucEp5ZXpSTFZiNlRoNXo3TmwtcWtVSHJHOHNTSGxyNkI1QzRjd2RSNkxnWklkMnNfZm5rTWdkcmd0?oc=5",
+        "published_date": "2026-12-24"
+      },
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 2
+    },
+    {
+      "answer": "MEXICO",
+      "clue": "City hosting a special Grand Prix event",
+      "topic": "sports",
+      "source": {
+        "title": "What makes the Mexico City Grand Prix special – and why you should see it",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVzI5OUxPN1haTGVYOGtvNHIyejQ0OXkyaURoMTRJQm9hV2JpRk5oZGV1WXdFSHNETXo2OUZrV3VZaVFPZW1BYTg2VklKaEIzbzlWOU5GdTZMUWtZM21nVWN0Z1RNak12WHlHejJab2wzN0MtUUFENXJ5ZWJpMTdnRUhhSkJ0QmhxT19lUWFmVHoxWTRlSGdTYnlwbDBydFZ3UXgtTjk1dEI0dUM2VFdreW5QWTRQQ2J6Y3B1c0VSbmJxUHduWEJQa1AyYkZPWkpRamhZS2ZYcw?oc=5",
+        "published_date": "2026-12-24"
+      },
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1
+    },
+    {
+      "answer": "COSEL",
+      "clue": "Country music artist whose album was recently reviewed",
+      "topic": "entertainment",
+      "source": {
+        "title": "Album Review – Cory Kosel’s “Dispatch From The Edge of Town”",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX0ZMRHRGN1psOERMUUV6andvdWlwd283bUlMR0V1aGhBWjkySDBndWlRd2FSbEd0R3FBNVRZVl9KdlN6N2VjSm9EY3Y3eF9TNFlXSzVLOFlOdGFNcWNNRVdBb2l6TFFuUUJZdFYzdUQzRk45bjE2OTJ6S3BzWnB5Q1hwUUJZMndhRVJGTDJjR0I?oc=5",
+        "published_date": "2026-12-24"
+      },
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 7
+    },
+    {
+      "answer": "MASTERS",
+      "clue": "Prestigious golf tournament featured in a special crossover piece",
+      "topic": "sports",
+      "source": {
+        "title": "MASTERS SPECIAL: When Formula 1 meets golf",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY1I4T0VfcFF1aDRLQlNMOUlPalZiZ2lHX252UWdOb3lnbDJtSDVSbTNFVW1sUGZoYmhxcXVYakl3b0FYbDUzT2I2c1d2VmRyMmJkX09BcHV6MGFvM3o1VlpaTjZCZGNWTHlnNjVVT0ZMelQ1LWx3SFY3c1p5WFBESUNJWXdvYjdiUEVrbWFZcFg3alR4aTJ4UTN1ZUpENm0waU1VMmM5WXJWTW0taDg4?oc=5",
+        "published_date": "2026-12-24"
+      },
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1
+    },
+    {
+      "answer": "GOLF",
+      "clue": "Sport that meets racing in a special feature article",
+      "topic": "sports",
+      "source": {
+        "title": "MASTERS SPECIAL: When Formula 1 meets golf",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY1I4T0VfcFF1aDRLQlNMOUlPalZiZ2lHX252UWdOb3lnbDJtSDVSbTNFVW1sUGZoYmhxcXVYakl3b0FYbDUzT2I2c1d2VmRyMmJkX09BcHV6MGFvM3o1VlpaTjZCZGNWTHlnNjVVT0ZMelQ1LWx3SFY3c1p5WFBESUNJWXdvYjdiUEVrbWFZcFg3alR4aTJ4UTN1ZUpENm0waU1VMmM5WXJWTW0taDg4?oc=5",
+        "published_date": "2026-12-24"
+      },
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 5
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "MASTERS"
+        },
+        {
+          "word": "5A",
+          "guess": "MEXICO"
+        },
+        {
+          "word": "8A",
+          "guess": "GOLF"
+        },
+        {
+          "word": "4D",
+          "guess": "DENMARK"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "YULE"
+        },
+        {
+          "word": "6D",
+          "guess": "KOSEL"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 1
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 0
+    }
+  ]
+}

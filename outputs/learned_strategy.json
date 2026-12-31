@@ -1,0 +1,38 @@
+{
+  "version": 6,
+  "topic_targets": {
+    "sports": 4,
+    "entertainment": 2,
+    "current_affairs": 2,
+    "other": 0
+  },
+  "difficulty_by_topic": {
+    "sports": 0.19,
+    "entertainment": 0.22,
+    "current_affairs": 0.12
+  },
+  "word_length_range": [
+    3,
+    8
+  ],
+  "clue_style": "Simplify sports clues with more accessible terminology while slightly increasing abstraction for current affairs to balance the personas into the 5-6 solve range.",
+  "learned_rules": [
+    "Keep every answer strictly 3-9 uppercase A-Z letters with no spaces, hyphens, or digits.",
+    "Never include the answer letters consecutively (ignoring punctuation and spaces) inside the clue.",
+    "Prefer concrete news nouns and entities clearly identifiable from the source article.",
+    "Ensure at least half of all clues for current affairs and entertainment feature universally recognized pop-culture or headline-level anchors.",
+    "Reduce current affairs clue complexity by embedding universally recognized mainstream news anchors rather than niche policy terminology.",
+    "Introduce slightly more subtle definitions or challenging synonyms for sports terms to prevent the sports fan from over-solving.",
+    "Introduce more figurative phrasing and less direct synonyms for sports and current affairs terms to lower solve rates for expert personas.",
+    "Avoid overly obvious headline nouns in current affairs clues, incorporating abstract contextual hints instead.",
+    "Lower the difficulty of sports clues by using widely recognized athlete names and mainstream team references.",
+    "Increase clue complexity for current affairs by introducing more oblique angles and abstract context to curb over-solving."
+  ],
+  "history_notes": [
+    "Round 1 (2026-12-23): sports_fan=0/8(quit), entertainment_fan=0/8(quit), current_affairs_fan=3/8 | avg=1.0",
+    "Round 2 (2026-12-24): sports_fan=4/8(quit), entertainment_fan=1/8(quit), current_affairs_fan=0/8(quit) | avg=1.67",
+    "Round 3 (2026-12-25): sports_fan=7/8, entertainment_fan=3/8(quit), current_affairs_fan=0/8(quit) | avg=3.33",
+    "Round 4 (2026-12-26): sports_fan=7/8, entertainment_fan=6/8, current_affairs_fan=8/8 | avg=7.0",
+    "Round 5 (2026-12-27): sports_fan=0/8(quit), entertainment_fan=2/8(quit), current_affairs_fan=7/8 | avg=3.0"
+  ]
+}

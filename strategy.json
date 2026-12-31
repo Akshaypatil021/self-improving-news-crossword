@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "topic_targets": {
+    "sports": 2,
+    "entertainment": 3,
+    "current_affairs": 3,
+    "other": 0
+  },
+  "difficulty_by_topic": {
+    "sports": 0.5,
+    "entertainment": 0.5,
+    "current_affairs": 0.5
+  },
+  "word_length_range": [4, 8],
+  "clue_style": "Write crisp, fair crossword clues strictly grounded in the source article. Describe the event, role, or object clearly without using the answer word or any substring of it. Aim for moderate specificity so an attentive news reader can solve it, while giving non-specialists fair context from the headline facts.",
+  "learned_rules": [
+    "Keep every answer strictly 3-9 uppercase A-Z letters with no spaces, hyphens, or digits.",
+    "Never include the answer letters consecutively (ignoring punctuation and spaces) inside the clue.",
+    "Prefer concrete news nouns and entities clearly identifiable from the source article."
+  ],
+  "history_notes": []
+}

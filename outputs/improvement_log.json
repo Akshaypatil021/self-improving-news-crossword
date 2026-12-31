@@ -1,0 +1,1195 @@
+{
+  "mode": "live",
+  "generated_at": "2026-12-31T11:23:21+00:00",
+  "train_dates": [
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
+  ],
+  "final_dates": [
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
+  ],
+  "frozen_strategy_hash": "e8dbf681d0ae",
+  "initial_strategy": {
+    "version": 1,
+    "topic_targets": {
+      "sports": 2,
+      "entertainment": 3,
+      "current_affairs": 3,
+      "other": 0
+    },
+    "difficulty_by_topic": {
+      "sports": 0.5,
+      "entertainment": 0.5,
+      "current_affairs": 0.5
+    },
+    "word_length_range": [
+      4,
+      8
+    ],
+    "clue_style": "Write crisp, fair crossword clues strictly grounded in the source article. Describe the event, role, or object clearly without using the answer word or any substring of it. Aim for moderate specificity so an attentive news reader can solve it, while giving non-specialists fair context from the headline facts.",
+    "learned_rules": [
+      "Keep every answer strictly 3-9 uppercase A-Z letters with no spaces, hyphens, or digits.",
+      "Never include the answer letters consecutively (ignoring punctuation and spaces) inside the clue.",
+      "Prefer concrete news nouns and entities clearly identifiable from the source article."
+    ],
+    "history_notes": []
+  },
+  "final_strategy": {
+    "version": 6,
+    "topic_targets": {
+      "sports": 4,
+      "entertainment": 2,
+      "current_affairs": 2,
+      "other": 0
+    },
+    "difficulty_by_topic": {
+      "sports": 0.19,
+      "entertainment": 0.22,
+      "current_affairs": 0.12
+    },
+    "word_length_range": [
+      3,
+      8
+    ],
+    "clue_style": "Simplify sports clues with more accessible terminology while slightly increasing abstraction for current affairs to balance the personas into the 5-6 solve range.",
+    "learned_rules": [
+      "Keep every answer strictly 3-9 uppercase A-Z letters with no spaces, hyphens, or digits.",
+      "Never include the answer letters consecutively (ignoring punctuation and spaces) inside the clue.",
+      "Prefer concrete news nouns and entities clearly identifiable from the source article.",
+      "Ensure at least half of all clues for current affairs and entertainment feature universally recognized pop-culture or headline-level anchors.",
+      "Reduce current affairs clue complexity by embedding universally recognized mainstream news anchors rather than niche policy terminology.",
+      "Introduce slightly more subtle definitions or challenging synonyms for sports terms to prevent the sports fan from over-solving.",
+      "Introduce more figurative phrasing and less direct synonyms for sports and current affairs terms to lower solve rates for expert personas.",
+      "Avoid overly obvious headline nouns in current affairs clues, incorporating abstract contextual hints instead.",
+      "Lower the difficulty of sports clues by using widely recognized athlete names and mainstream team references.",
+      "Increase clue complexity for current affairs by introducing more oblique angles and abstract context to curb over-solving."
+    ],
+    "history_notes": [
+      "Round 1 (2026-12-23): sports_fan=0/8(quit), entertainment_fan=0/8(quit), current_affairs_fan=3/8 | avg=1.0",
+      "Round 2 (2026-12-24): sports_fan=4/8(quit), entertainment_fan=1/8(quit), current_affairs_fan=0/8(quit) | avg=1.67",
+      "Round 3 (2026-12-25): sports_fan=7/8, entertainment_fan=3/8(quit), current_affairs_fan=0/8(quit) | avg=3.33",
+      "Round 4 (2026-12-26): sports_fan=7/8, entertainment_fan=6/8, current_affairs_fan=8/8 | avg=7.0",
+      "Round 5 (2026-12-27): sports_fan=0/8(quit), entertainment_fan=2/8(quit), current_affairs_fan=7/8 | avg=3.0"
+    ]
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "puzzle_id": "round-1",
+      "news_date": "2026-12-23",
+      "news_source": "live",
+      "puzzle_path": "outputs/rounds/round-1.json",
+      "persona_summary": {
+        "sports_fan": {
+          "words_solved": 0,
+          "gave_up": true,
+          "attempts": 3
+        },
+        "entertainment_fan": {
+          "words_solved": 0,
+          "gave_up": true,
+          "attempts": 4
+        },
+        "current_affairs_fan": {
+          "words_solved": 3,
+          "gave_up": false,
+          "attempts": 8
+        }
+      },
+      "strategy_before": {
+        "version": 1,
+        "topic_targets": {
+          "sports": 2,
+          "entertainment": 3,
+          "current_affairs": 3,
+          "other": 0
+        },
+        "difficulty_by_topic": {
+          "sports": 0.5,
+          "entertainment": 0.5,
+          "current_affairs": 0.5
+        },
+        "word_length_range": [
+          4,
+          8
+        ],
+        "learned_rules": [
+          "Keep every answer strictly 3-9 uppercase A-Z letters with no spaces, hyphens, or digits.",
+          "Never include the answer letters consecutively (ignoring punctuation and spaces) inside the clue.",
+          "Prefer concrete news nouns and entities clearly identifiable from the source article."
+        ]
+      },
+      "strategy_after": {
+        "version": 2,
+        "topic_targets": {
+          "sports": 3,
+          "entertainment": 2,
+          "current_affairs": 3,
+          "other": 0
+        },
+        "difficulty_by_topic": {
+          "sports": 0.35,
+          "entertainment": 0.35,
+          "current_affairs": 0.37
+        },
+        "word_length_range": [
+          4,
+          7
+        ],
+        "learned_rules": [
+          "Keep every answer strictly 3-9 uppercase A-Z letters with no spaces, hyphens, or digits.",
+          "Never include the answer letters consecutively (ignoring punctuation and spaces) inside the clue.",
+          "Prefer concrete news nouns and entities clearly identifiable from the source article.",
+          "Favor shorter words (3-5 letters) for sports and entertainment answers to boost solve rates for struggling personas.",
+          "Include more widely recognizable context in clues for complex current affairs terms to lower the effective difficulty."
+        ]
+      },
+      "improver_log": {
+        "round": 1,
+        "puzzle_id": "round-1",
+        "news_date": "2026-12-23",
+        "persona_results": {
+          "sports_fan": {
+            "words_solved": 0,
+            "gave_up": true,
+            "attempts_count": 3,
+            "in_target_range": false,
+            "own_topic_solved": 0,
+            "own_topic_attempted": 0
+          },
+          "entertainment_fan": {
+            "words_solved": 0,
+            "gave_up": true,
+            "attempts_count": 4,
+            "in_target_range": false,
+            "own_topic_solved": 0,
+            "own_topic_attempted": 2
+          },
+          "current_affairs_fan": {
+            "words_solved": 3,
+            "gave_up": false,
+            "attempts_count": 8,
+            "in_target_range": false,
+            "own_topic_solved": 3,
+            "own_topic_attempted": 3
+          }
+        },
+        "topic_stats": {
+          "sports": {
+            "words_in_puzzle": 2,
+            "attempts": 2,
+            "solved": 0,
+            "solve_rate": 0.0
+          },
+          "entertainment": {
+            "words_in_puzzle": 3,
+            "attempts": 6,
+            "solved": 0,
+            "solve_rate": 0.0
+          },
+          "current_affairs": {
+            "words_in_puzzle": 3,
+            "attempts": 7,
+            "solved": 3,
+            "solve_rate": 0.43
+          },
+          "other": {
+            "words_in_puzzle": 0,
+            "attempts": 0,
+            "solved": 0,
+            "solve_rate": 0.0
+          }
+        },
+        "length_stats": {
+          "short_3_4": {
+            "attempts": 1,
+            "solved": 0,
+            "solve_rate": 0.0
+          },
+          "medium_5_6": {
+            "attempts": 11,
+            "solved": 3,
+            "solve_rate": 0.27
+          },
+          "long_7_9": {
+            "attempts": 3,
+            "solved": 0,
+            "solve_rate": 0.0
+          }
+        },
+        "avg_words_solved": 1.0,
+        "all_in_target": false,
+        "diagnosed_issues": [
+          "sports_fan solved 0/8 (below 5-6) and gave up.",
+          "entertainment_fan solved 0/8 (below 5-6) and gave up.",
+          "current_affairs_fan solved 3/8 (below 5-6).",
+          "Topic 'sports' solve rate was low (0%).",
+          "Topic 'entertainment' solve rate was low (0%).",
+          "Topic 'current_affairs' solve rate was low (43%).",
+          "Long words (7-9 letters) struggled (0% solved)."
+        ],
+        "changes": [
+          "difficulty_by_topic.sports: 0.50 -> 0.35 (solve_rate=0%, sports_fan=0/8)",
+          "difficulty_by_topic.entertainment: 0.50 -> 0.35 (solve_rate=0%, entertainment_fan=0/8)",
+          "difficulty_by_topic.current_affairs: 0.50 -> 0.37 (solve_rate=43%, current_affairs_fan=3/8)",
+          "topic_targets: shifted +1 to sports from entertainment ({'sports': 3, 'entertainment': 2, 'current_affairs': 3, 'other': 0})",
+          "word_length_range: [4, 8] -> [4, 7]",
+          "clue_style updated: Simplify and soften clues for sports and entertainment topics to make them much more accessible, while slightly reducing overall specificity so all personas hit the 5-6 word target range.",
+          "learned_rule added: Favor shorter words (3-5 letters) for sports and entertainment answers to boost solve rates for struggling personas.",
+          "learned_rule added: Include more widely recognizable context in clues for complex current affairs terms to lower the effective difficulty."
+        ],
+        "strategy_before": {
+          "version": 1,
+          "topic_targets": {
+            "sports": 2,
+            "entertainment": 3,
+            "current_affairs": 3,
+            "other": 0
+          },
+          "difficulty_by_topic": {
+            "sports": 0.5,
+            "entertainment": 0.5,
+            "current_affairs": 0.5
+          },
+          "word_length_range": [
+            4,
+            8
+          ]
+        },
+        "strategy_after": {
+          "version": 2,
+          "topic_targets": {
+            "sports": 3,
+            "entertainment": 2,
+            "current_affairs": 3,
+            "other": 0
+          },
+          "difficulty_by_topic": {
+            "sports": 0.35,
+            "entertainment": 0.35,
+            "current_affairs": 0.37
+          },
+          "word_length_range": [
+            4,
+            7
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "puzzle_id": "round-2",
+      "news_date": "2026-12-24",
+      "news_source": "live",
+      "puzzle_path": "outputs/rounds/round-2.json",
+      "persona_summary": {
+        "sports_fan": {
+          "words_solved": 4,
+          "gave_up": true,
+          "attempts": 7
+        },
+        "entertainment_fan": {
+          "words_solved": 1,
+          "gave_up": true,
+          "attempts": 5
+        },
+        "current_affairs_fan": {
+          "words_solved": 0,
+          "gave_up": true,
+          "attempts": 6
+        }
+      },
+      "strategy_before": {
+        "version": 2,
+        "topic_targets": {
+          "sports": 3,
+          "entertainment": 2,
+          "current_affairs": 3,
+          "other": 0
+        },
+        "difficulty_by_topic": {
+          "sports": 0.35,
+          "entertainment": 0.35,
+          "current_affairs": 0.37
+        },
+        "word_length_range": [
+          4,
+          7
+        ],
+        "learned_rules": [
+          "Keep every answer strictly 3-9 uppercase A-Z letters with no spaces, hyphens, or digits.",
+          "Never include the answer letters consecutively (ignoring punctuation and spaces) inside the clue.",
+          "Prefer concrete news nouns and entities clearly identifiable from the source article.",
+          "Favor shorter words (3-5 letters) for sports and entertainment answers to boost solve rates for struggling personas.",
+          "Include more widely recognizable context in clues for complex current affairs terms to lower the effective difficulty."
+        ]
+      },
+      "strategy_after": {
+        "version": 3,
+        "topic_targets": {
+          "sports": 2,
+          "entertainment": 2,
+          "current_affairs": 4,
+          "other": 0
+        },
+        "difficulty_by_topic": {
+          "sports": 0.22,
+          "entertainment": 0.2,
+          "current_affairs": 0.22
+        },
+        "word_length_range": [
+          4,
+          7
+        ],
+        "learned_rules": [
+          "Keep every answer strictly 3-9 uppercase A-Z letters with no spaces, hyphens, or digits.",
+          "Never include the answer letters consecutively (ignoring punctuation and spaces) inside the clue.",
+          "Prefer concrete news nouns and entities clearly identifiable from the source article.",
+          "Favor shorter words (3-5 letters) for sports and entertainment answers to boost solve rates for struggling personas.",
+          "Include more widely recognizable context in clues for complex current affairs terms to lower the effective difficulty.",
+          "Strictly limit puzzle answers to lengths between 3 and 6 letters to improve solve rates across all player personas.",
+          "Ensure at least half of all clues for current affairs and entertainment feature universally recognized pop-culture or headline-level anchors."
+        ]
+      },
+      "improver_log": {
+        "round": 2,
+        "puzzle_id": "round-2",
+        "news_date": "2026-12-24",
+        "persona_results": {
+          "sports_fan": {
+            "words_solved": 4,
+            "gave_up": true,
+            "attempts_count": 7,
+            "in_target_range": false,
+            "own_topic_solved": 3,
+            "own_topic_attempted": 3
+          },
+          "entertainment_fan": {
+            "words_solved": 1,
+            "gave_up": true,
+            "attempts_count": 5,
+            "in_target_range": false,
+            "own_topic_solved": 1,
+            "own_topic_attempted": 2
+          },
+          "current_affairs_fan": {
+            "words_solved": 0,
+            "gave_up": true,
+            "attempts_count": 6,
+            "in_target_range": false,
+            "own_topic_solved": 0,
+            "own_topic_attempted": 3
+          }
+        },
+        "topic_stats": {
+          "sports": {
+            "words_in_puzzle": 3,
+            "attempts": 7,
+            "solved": 3,
+            "solve_rate": 0.43
+          },
+          "entertainment": {
+            "words_in_puzzle": 2,
+            "attempts": 5,
+            "solved": 1,
+            "solve_rate": 0.2
+          },
+          "current_affairs": {
+            "words_in_puzzle": 3,
+            "attempts": 6,
+            "solved": 1,
+            "solve_rate": 0.17
+          },
+          "other": {
+            "words_in_puzzle": 0,
+            "attempts": 0,
+            "solved": 0,
+            "solve_rate": 0.0
+          }
+        },
+        "length_stats": {
+          "short_3_4": {
+            "attempts": 5,
+            "solved": 2,
+            "solve_rate": 0.4
+          },
+          "medium_5_6": {
+            "attempts": 5,
+            "solved": 1,
+            "solve_rate": 0.2
+          },
+          "long_7_9": {
+            "attempts": 8,
+            "solved": 2,
+            "solve_rate": 0.25
+          }
+        },
+        "avg_words_solved": 1.67,
+        "all_in_target": false,
+        "diagnosed_issues": [
+          "sports_fan solved 4/8 (below 5-6) and gave up.",
+          "entertainment_fan solved 1/8 (below 5-6) and gave up.",
+          "current_affairs_fan solved 0/8 (below 5-6) and gave up.",
+          "Topic 'sports' solve rate was low (43%).",
+          "Topic 'entertainment' solve rate was low (20%).",
+          "Topic 'current_affairs' solve rate was low (17%).",
+          "Long words (7-9 letters) struggled (25% solved)."
+        ],
+        "changes": [
+          "difficulty_by_topic.sports: 0.35 -> 0.22 (solve_rate=43%, sports_fan=4/8)",
+          "difficulty_by_topic.entertainment: 0.35 -> 0.20 (solve_rate=20%, entertainment_fan=1/8)",
+          "difficulty_by_topic.current_affairs: 0.37 -> 0.22 (solve_rate=17%, current_affairs_fan=0/8)",
+          "topic_targets: shifted +1 to current_affairs from sports ({'sports': 2, 'entertainment': 2, 'current_affairs': 4, 'other': 0})",
+          "clue_style updated: Craft exceptionally direct, highly accessible clues with zero obscure jargon for all topics, utilizing shorter word lengths and prominent contextual hints to ensure every persona comfortably reaches the 5-6 word solved target.",
+          "learned_rule added: Strictly limit puzzle answers to lengths between 3 and 6 letters to improve solve rates across all player personas.",
+          "learned_rule added: Ensure at least half of all clues for current affairs and entertainment feature universally recognized pop-culture or headline-level anchors."
+        ],
+        "strategy_before": {
+          "version": 2,
+          "topic_targets": {
+            "sports": 3,
+            "entertainment": 2,
+            "current_affairs": 3,
+            "other": 0
+          },
+          "difficulty_by_topic": {
+            "sports": 0.35,
+            "entertainment": 0.35,
+            "current_affairs": 0.37
+          },
+          "word_length_range": [
+            4,
+            7
+          ]
+        },
+        "strategy_after": {
+          "version": 3,
+          "topic_targets": {
+            "sports": 2,
+            "entertainment": 2,
+            "current_affairs": 4,
+            "other": 0
+          },
+          "difficulty_by_topic": {
+            "sports": 0.22,
+            "entertainment": 0.2,
+            "current_affairs": 0.22
+          },
+          "word_length_range": [
+            4,
+            7
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "puzzle_id": "round-3",
+      "news_date": "2026-12-25",
+      "news_source": "live",
+      "puzzle_path": "outputs/rounds/round-3.json",
+      "persona_summary": {
+        "sports_fan": {
+          "words_solved": 7,
+          "gave_up": false,
+          "attempts": 8
+        },
+        "entertainment_fan": {
+          "words_solved": 3,
+          "gave_up": true,
+          "attempts": 8
+        },
+        "current_affairs_fan": {
+          "words_solved": 0,
+          "gave_up": true,
+          "attempts": 6
+        }
+      },
+      "strategy_before": {
+        "version": 3,
+        "topic_targets": {
+          "sports": 2,
+          "entertainment": 2,
+          "current_affairs": 4,
+          "other": 0
+        },
+        "difficulty_by_topic": {
+          "sports": 0.22,
+          "entertainment": 0.2,
+          "current_affairs": 0.22
+        },
+        "word_length_range": [
+          4,
+          7
+        ],
+        "learned_rules": [
+          "Keep every answer strictly 3-9 uppercase A-Z letters with no spaces, hyphens, or digits.",
+          "Never include the answer letters consecutively (ignoring punctuation and spaces) inside the clue.",
+          "Prefer concrete news nouns and entities clearly identifiable from the source article.",
+          "Favor shorter words (3-5 letters) for sports and entertainment answers to boost solve rates for struggling personas.",
+          "Include more widely recognizable context in clues for complex current affairs terms to lower the effective difficulty.",
+          "Strictly limit puzzle answers to lengths between 3 and 6 letters to improve solve rates across all player personas.",
+          "Ensure at least half of all clues for current affairs and entertainment feature universally recognized pop-culture or headline-level anchors."
+        ]
+      },
+      "strategy_after": {
+        "version": 4,
+        "topic_targets": {
+          "sports": 2,
+          "entertainment": 2,
+          "current_affairs": 4,
+          "other": 0
+        },
+        "difficulty_by_topic": {
+          "sports": 0.19,
+          "entertainment": 0.15,
+          "current_affairs": 0.1
+        },
+        "word_length_range": [
+          3,
+          7
+        ],
+        "learned_rules": [
+          "Keep every answer strictly 3-9 uppercase A-Z letters with no spaces, hyphens, or digits.",
+          "Never include the answer letters consecutively (ignoring punctuation and spaces) inside the clue.",
+          "Prefer concrete news nouns and entities clearly identifiable from the source article.",
+          "Favor shorter words (3-5 letters) for sports and entertainment answers to boost solve rates for struggling personas.",
+          "Include more widely recognizable context in clues for complex current affairs terms to lower the effective difficulty.",
+          "Strictly limit puzzle answers to lengths between 3 and 6 letters to improve solve rates across all player personas.",
+          "Ensure at least half of all clues for current affairs and entertainment feature universally recognized pop-culture or headline-level anchors.",
+          "Reduce current affairs clue complexity by embedding universally recognized mainstream news anchors rather than niche policy terminology.",
+          "Introduce slightly more subtle definitions or challenging synonyms for sports terms to prevent the sports fan from over-solving."
+        ]
+      },
+      "improver_log": {
+        "round": 3,
+        "puzzle_id": "round-3",
+        "news_date": "2026-12-25",
+        "persona_results": {
+          "sports_fan": {
+            "words_solved": 7,
+            "gave_up": false,
+            "attempts_count": 8,
+            "in_target_range": false,
+            "own_topic_solved": 1,
+            "own_topic_attempted": 2
+          },
+          "entertainment_fan": {
+            "words_solved": 3,
+            "gave_up": true,
+            "attempts_count": 8,
+            "in_target_range": false,
+            "own_topic_solved": 2,
+            "own_topic_attempted": 2
+          },
+          "current_affairs_fan": {
+            "words_solved": 0,
+            "gave_up": true,
+            "attempts_count": 6,
+            "in_target_range": false,
+            "own_topic_solved": 0,
+            "own_topic_attempted": 4
+          }
+        },
+        "topic_stats": {
+          "sports": {
+            "words_in_puzzle": 2,
+            "attempts": 4,
+            "solved": 2,
+            "solve_rate": 0.5
+          },
+          "entertainment": {
+            "words_in_puzzle": 2,
+            "attempts": 6,
+            "solved": 4,
+            "solve_rate": 0.67
+          },
+          "current_affairs": {
+            "words_in_puzzle": 4,
+            "attempts": 12,
+            "solved": 4,
+            "solve_rate": 0.33
+          },
+          "other": {
+            "words_in_puzzle": 0,
+            "attempts": 0,
+            "solved": 0,
+            "solve_rate": 0.0
+          }
+        },
+        "length_stats": {
+          "short_3_4": {
+            "attempts": 7,
+            "solved": 3,
+            "solve_rate": 0.43
+          },
+          "medium_5_6": {
+            "attempts": 9,
+            "solved": 4,
+            "solve_rate": 0.44
+          },
+          "long_7_9": {
+            "attempts": 6,
+            "solved": 3,
+            "solve_rate": 0.5
+          }
+        },
+        "avg_words_solved": 3.33,
+        "all_in_target": false,
+        "diagnosed_issues": [
+          "sports_fan solved 7/8 (above 5-6).",
+          "entertainment_fan solved 3/8 (below 5-6) and gave up.",
+          "current_affairs_fan solved 0/8 (below 5-6) and gave up.",
+          "Topic 'current_affairs' solve rate was low (33%)."
+        ],
+        "changes": [
+          "difficulty_by_topic.sports: 0.22 -> 0.19 (solve_rate=50%, sports_fan=7/8)",
+          "difficulty_by_topic.entertainment: 0.20 -> 0.15 (solve_rate=67%, entertainment_fan=3/8)",
+          "difficulty_by_topic.current_affairs: 0.22 -> 0.10 (solve_rate=33%, current_affairs_fan=0/8)",
+          "word_length_range: [4, 7] -> [3, 7]",
+          "clue_style updated: Simplify current affairs clues by using universally known public figures and headline concepts, while making sports clues slightly more nuanced to rein in the sports fan's solve count.",
+          "learned_rule added: Reduce current affairs clue complexity by embedding universally recognized mainstream news anchors rather than niche policy terminology.",
+          "learned_rule added: Introduce slightly more subtle definitions or challenging synonyms for sports terms to prevent the sports fan from over-solving."
+        ],
+        "strategy_before": {
+          "version": 3,
+          "topic_targets": {
+            "sports": 2,
+            "entertainment": 2,
+            "current_affairs": 4,
+            "other": 0
+          },
+          "difficulty_by_topic": {
+            "sports": 0.22,
+            "entertainment": 0.2,
+            "current_affairs": 0.22
+          },
+          "word_length_range": [
+            4,
+            7
+          ]
+        },
+        "strategy_after": {
+          "version": 4,
+          "topic_targets": {
+            "sports": 2,
+            "entertainment": 2,
+            "current_affairs": 4,
+            "other": 0
+          },
+          "difficulty_by_topic": {
+            "sports": 0.19,
+            "entertainment": 0.15,
+            "current_affairs": 0.1
+          },
+          "word_length_range": [
+            3,
+            7
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "puzzle_id": "round-4",
+      "news_date": "2026-12-26",
+      "news_source": "live",
+      "puzzle_path": "outputs/rounds/round-4.json",
+      "persona_summary": {
+        "sports_fan": {
+          "words_solved": 7,
+          "gave_up": false,
+          "attempts": 8
+        },
+        "entertainment_fan": {
+          "words_solved": 6,
+          "gave_up": false,
+          "attempts": 8
+        },
+        "current_affairs_fan": {
+          "words_solved": 8,
+          "gave_up": false,
+          "attempts": 8
+        }
+      },
+      "strategy_before": {
+        "version": 4,
+        "topic_targets": {
+          "sports": 2,
+          "entertainment": 2,
+          "current_affairs": 4,
+          "other": 0
+        },
+        "difficulty_by_topic": {
+          "sports": 0.19,
+          "entertainment": 0.15,
+          "current_affairs": 0.1
+        },
+        "word_length_range": [
+          3,
+          7
+        ],
+        "learned_rules": [
+          "Keep every answer strictly 3-9 uppercase A-Z letters with no spaces, hyphens, or digits.",
+          "Never include the answer letters consecutively (ignoring punctuation and spaces) inside the clue.",
+          "Prefer concrete news nouns and entities clearly identifiable from the source article.",
+          "Favor shorter words (3-5 letters) for sports and entertainment answers to boost solve rates for struggling personas.",
+          "Include more widely recognizable context in clues for complex current affairs terms to lower the effective difficulty.",
+          "Strictly limit puzzle answers to lengths between 3 and 6 letters to improve solve rates across all player personas.",
+          "Ensure at least half of all clues for current affairs and entertainment feature universally recognized pop-culture or headline-level anchors.",
+          "Reduce current affairs clue complexity by embedding universally recognized mainstream news anchors rather than niche policy terminology.",
+          "Introduce slightly more subtle definitions or challenging synonyms for sports terms to prevent the sports fan from over-solving."
+        ]
+      },
+      "strategy_after": {
+        "version": 5,
+        "topic_targets": {
+          "sports": 3,
+          "entertainment": 2,
+          "current_affairs": 3,
+          "other": 0
+        },
+        "difficulty_by_topic": {
+          "sports": 0.34,
+          "entertainment": 0.27,
+          "current_affairs": 0.15
+        },
+        "word_length_range": [
+          3,
+          8
+        ],
+        "learned_rules": [
+          "Keep every answer strictly 3-9 uppercase A-Z letters with no spaces, hyphens, or digits.",
+          "Never include the answer letters consecutively (ignoring punctuation and spaces) inside the clue.",
+          "Prefer concrete news nouns and entities clearly identifiable from the source article.",
+          "Include more widely recognizable context in clues for complex current affairs terms to lower the effective difficulty.",
+          "Strictly limit puzzle answers to lengths between 3 and 6 letters to improve solve rates across all player personas.",
+          "Ensure at least half of all clues for current affairs and entertainment feature universally recognized pop-culture or headline-level anchors.",
+          "Reduce current affairs clue complexity by embedding universally recognized mainstream news anchors rather than niche policy terminology.",
+          "Introduce slightly more subtle definitions or challenging synonyms for sports terms to prevent the sports fan from over-solving.",
+          "Introduce more figurative phrasing and less direct synonyms for sports and current affairs terms to lower solve rates for expert personas.",
+          "Avoid overly obvious headline nouns in current affairs clues, incorporating abstract contextual hints instead."
+        ]
+      },
+      "improver_log": {
+        "round": 4,
+        "puzzle_id": "round-4",
+        "news_date": "2026-12-26",
+        "persona_results": {
+          "sports_fan": {
+            "words_solved": 7,
+            "gave_up": false,
+            "attempts_count": 8,
+            "in_target_range": false,
+            "own_topic_solved": 2,
+            "own_topic_attempted": 2
+          },
+          "entertainment_fan": {
+            "words_solved": 6,
+            "gave_up": false,
+            "attempts_count": 8,
+            "in_target_range": true,
+            "own_topic_solved": 2,
+            "own_topic_attempted": 2
+          },
+          "current_affairs_fan": {
+            "words_solved": 8,
+            "gave_up": false,
+            "attempts_count": 8,
+            "in_target_range": false,
+            "own_topic_solved": 4,
+            "own_topic_attempted": 4
+          }
+        },
+        "topic_stats": {
+          "sports": {
+            "words_in_puzzle": 2,
+            "attempts": 6,
+            "solved": 6,
+            "solve_rate": 1.0
+          },
+          "entertainment": {
+            "words_in_puzzle": 2,
+            "attempts": 6,
+            "solved": 6,
+            "solve_rate": 1.0
+          },
+          "current_affairs": {
+            "words_in_puzzle": 4,
+            "attempts": 12,
+            "solved": 9,
+            "solve_rate": 0.75
+          },
+          "other": {
+            "words_in_puzzle": 0,
+            "attempts": 0,
+            "solved": 0,
+            "solve_rate": 0.0
+          }
+        },
+        "length_stats": {
+          "short_3_4": {
+            "attempts": 12,
+            "solved": 10,
+            "solve_rate": 0.83
+          },
+          "medium_5_6": {
+            "attempts": 6,
+            "solved": 6,
+            "solve_rate": 1.0
+          },
+          "long_7_9": {
+            "attempts": 6,
+            "solved": 5,
+            "solve_rate": 0.83
+          }
+        },
+        "avg_words_solved": 7.0,
+        "all_in_target": false,
+        "diagnosed_issues": [
+          "sports_fan solved 7/8 (above 5-6).",
+          "current_affairs_fan solved 8/8 (above 5-6).",
+          "Topic 'sports' solve rate was very high (100%).",
+          "Topic 'entertainment' solve rate was very high (100%)."
+        ],
+        "changes": [
+          "difficulty_by_topic.sports: 0.19 -> 0.34 (solve_rate=100%, sports_fan=7/8)",
+          "difficulty_by_topic.entertainment: 0.15 -> 0.27 (solve_rate=100%, entertainment_fan=6/8)",
+          "difficulty_by_topic.current_affairs: 0.10 -> 0.15 (solve_rate=75%, current_affairs_fan=8/8)",
+          "topic_targets: rebalanced +1 to sports from current_affairs ({'sports': 3, 'entertainment': 2, 'current_affairs': 3, 'other': 0})",
+          "word_length_range: [3, 7] -> [3, 8]",
+          "clue_style updated: Increase the subtlety and nuance of sports and current affairs clues to challenge high-performing solvers and restrict overall solves into the 5-6 range.",
+          "learned_rule added: Introduce more figurative phrasing and less direct synonyms for sports and current affairs terms to lower solve rates for expert personas.",
+          "learned_rule added: Avoid overly obvious headline nouns in current affairs clues, incorporating abstract contextual hints instead."
+        ],
+        "strategy_before": {
+          "version": 4,
+          "topic_targets": {
+            "sports": 2,
+            "entertainment": 2,
+            "current_affairs": 4,
+            "other": 0
+          },
+          "difficulty_by_topic": {
+            "sports": 0.19,
+            "entertainment": 0.15,
+            "current_affairs": 0.1
+          },
+          "word_length_range": [
+            3,
+            7
+          ]
+        },
+        "strategy_after": {
+          "version": 5,
+          "topic_targets": {
+            "sports": 3,
+            "entertainment": 2,
+            "current_affairs": 3,
+            "other": 0
+          },
+          "difficulty_by_topic": {
+            "sports": 0.34,
+            "entertainment": 0.27,
+            "current_affairs": 0.15
+          },
+          "word_length_range": [
+            3,
+            8
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "puzzle_id": "round-5",
+      "news_date": "2026-12-27",
+      "news_source": "live",
+      "puzzle_path": "outputs/rounds/round-5.json",
+      "persona_summary": {
+        "sports_fan": {
+          "words_solved": 0,
+          "gave_up": true,
+          "attempts": 3
+        },
+        "entertainment_fan": {
+          "words_solved": 2,
+          "gave_up": true,
+          "attempts": 6
+        },
+        "current_affairs_fan": {
+          "words_solved": 7,
+          "gave_up": false,
+          "attempts": 8
+        }
+      },
+      "strategy_before": {
+        "version": 5,
+        "topic_targets": {
+          "sports": 3,
+          "entertainment": 2,
+          "current_affairs": 3,
+          "other": 0
+        },
+        "difficulty_by_topic": {
+          "sports": 0.34,
+          "entertainment": 0.27,
+          "current_affairs": 0.15
+        },
+        "word_length_range": [
+          3,
+          8
+        ],
+        "learned_rules": [
+          "Keep every answer strictly 3-9 uppercase A-Z letters with no spaces, hyphens, or digits.",
+          "Never include the answer letters consecutively (ignoring punctuation and spaces) inside the clue.",
+          "Prefer concrete news nouns and entities clearly identifiable from the source article.",
+          "Include more widely recognizable context in clues for complex current affairs terms to lower the effective difficulty.",
+          "Strictly limit puzzle answers to lengths between 3 and 6 letters to improve solve rates across all player personas.",
+          "Ensure at least half of all clues for current affairs and entertainment feature universally recognized pop-culture or headline-level anchors.",
+          "Reduce current affairs clue complexity by embedding universally recognized mainstream news anchors rather than niche policy terminology.",
+          "Introduce slightly more subtle definitions or challenging synonyms for sports terms to prevent the sports fan from over-solving.",
+          "Introduce more figurative phrasing and less direct synonyms for sports and current affairs terms to lower solve rates for expert personas.",
+          "Avoid overly obvious headline nouns in current affairs clues, incorporating abstract contextual hints instead."
+        ]
+      },
+      "strategy_after": {
+        "version": 6,
+        "topic_targets": {
+          "sports": 4,
+          "entertainment": 2,
+          "current_affairs": 2,
+          "other": 0
+        },
+        "difficulty_by_topic": {
+          "sports": 0.19,
+          "entertainment": 0.22,
+          "current_affairs": 0.12
+        },
+        "word_length_range": [
+          3,
+          8
+        ],
+        "learned_rules": [
+          "Keep every answer strictly 3-9 uppercase A-Z letters with no spaces, hyphens, or digits.",
+          "Never include the answer letters consecutively (ignoring punctuation and spaces) inside the clue.",
+          "Prefer concrete news nouns and entities clearly identifiable from the source article.",
+          "Ensure at least half of all clues for current affairs and entertainment feature universally recognized pop-culture or headline-level anchors.",
+          "Reduce current affairs clue complexity by embedding universally recognized mainstream news anchors rather than niche policy terminology.",
+          "Introduce slightly more subtle definitions or challenging synonyms for sports terms to prevent the sports fan from over-solving.",
+          "Introduce more figurative phrasing and less direct synonyms for sports and current affairs terms to lower solve rates for expert personas.",
+          "Avoid overly obvious headline nouns in current affairs clues, incorporating abstract contextual hints instead.",
+          "Lower the difficulty of sports clues by using widely recognized athlete names and mainstream team references.",
+          "Increase clue complexity for current affairs by introducing more oblique angles and abstract context to curb over-solving."
+        ]
+      },
+      "improver_log": {
+        "round": 5,
+        "puzzle_id": "round-5",
+        "news_date": "2026-12-27",
+        "persona_results": {
+          "sports_fan": {
+            "words_solved": 0,
+            "gave_up": true,
+            "attempts_count": 3,
+            "in_target_range": false,
+            "own_topic_solved": 0,
+            "own_topic_attempted": 2
+          },
+          "entertainment_fan": {
+            "words_solved": 2,
+            "gave_up": true,
+            "attempts_count": 6,
+            "in_target_range": false,
+            "own_topic_solved": 2,
+            "own_topic_attempted": 2
+          },
+          "current_affairs_fan": {
+            "words_solved": 7,
+            "gave_up": false,
+            "attempts_count": 8,
+            "in_target_range": false,
+            "own_topic_solved": 3,
+            "own_topic_attempted": 3
+          }
+        },
+        "topic_stats": {
+          "sports": {
+            "words_in_puzzle": 3,
+            "attempts": 7,
+            "solved": 2,
+            "solve_rate": 0.29
+          },
+          "entertainment": {
+            "words_in_puzzle": 2,
+            "attempts": 4,
+            "solved": 4,
+            "solve_rate": 1.0
+          },
+          "current_affairs": {
+            "words_in_puzzle": 3,
+            "attempts": 6,
+            "solved": 3,
+            "solve_rate": 0.5
+          },
+          "other": {
+            "words_in_puzzle": 0,
+            "attempts": 0,
+            "solved": 0,
+            "solve_rate": 0.0
+          }
+        },
+        "length_stats": {
+          "short_3_4": {
+            "attempts": 6,
+            "solved": 1,
+            "solve_rate": 0.17
+          },
+          "medium_5_6": {
+            "attempts": 8,
+            "solved": 5,
+            "solve_rate": 0.62
+          },
+          "long_7_9": {
+            "attempts": 3,
+            "solved": 3,
+            "solve_rate": 1.0
+          }
+        },
+        "avg_words_solved": 3.0,
+        "all_in_target": false,
+        "diagnosed_issues": [
+          "sports_fan solved 0/8 (below 5-6) and gave up.",
+          "entertainment_fan solved 2/8 (below 5-6) and gave up.",
+          "current_affairs_fan solved 7/8 (above 5-6).",
+          "Topic 'sports' solve rate was low (29%).",
+          "Topic 'entertainment' solve rate was very high (100%)."
+        ],
+        "changes": [
+          "difficulty_by_topic.sports: 0.34 -> 0.19 (solve_rate=29%, sports_fan=0/8)",
+          "difficulty_by_topic.entertainment: 0.27 -> 0.22 (solve_rate=100%, entertainment_fan=2/8)",
+          "difficulty_by_topic.current_affairs: 0.15 -> 0.12 (solve_rate=50%, current_affairs_fan=7/8)",
+          "topic_targets: shifted +1 to sports from current_affairs ({'sports': 4, 'entertainment': 2, 'current_affairs': 2, 'other': 0})",
+          "clue_style updated: Simplify sports clues with more accessible terminology while slightly increasing abstraction for current affairs to balance the personas into the 5-6 solve range.",
+          "learned_rule added: Lower the difficulty of sports clues by using widely recognized athlete names and mainstream team references.",
+          "learned_rule added: Increase clue complexity for current affairs by introducing more oblique angles and abstract context to curb over-solving."
+        ],
+        "strategy_before": {
+          "version": 5,
+          "topic_targets": {
+            "sports": 3,
+            "entertainment": 2,
+            "current_affairs": 3,
+            "other": 0
+          },
+          "difficulty_by_topic": {
+            "sports": 0.34,
+            "entertainment": 0.27,
+            "current_affairs": 0.15
+          },
+          "word_length_range": [
+            3,
+            8
+          ]
+        },
+        "strategy_after": {
+          "version": 6,
+          "topic_targets": {
+            "sports": 4,
+            "entertainment": 2,
+            "current_affairs": 2,
+            "other": 0
+          },
+          "difficulty_by_topic": {
+            "sports": 0.19,
+            "entertainment": 0.22,
+            "current_affairs": 0.12
+          },
+          "word_length_range": [
+            3,
+            8
+          ]
+        }
+      }
+    }
+  ],
+  "final_results": [
+    {
+      "puzzle_id": "final-1",
+      "news_date": "2026-12-28",
+      "news_source": "live",
+      "puzzle_path": "outputs/final-1.json",
+      "persona_summary": {
+        "sports_fan": {
+          "words_solved": 8,
+          "gave_up": false,
+          "attempts": 8
+        },
+        "entertainment_fan": {
+          "words_solved": 1,
+          "gave_up": true,
+          "attempts": 5
+        },
+        "current_affairs_fan": {
+          "words_solved": 7,
+          "gave_up": false,
+          "attempts": 8
+        }
+      },
+      "strategy_hash": "e8dbf681d0ae"
+    },
+    {
+      "puzzle_id": "final-2",
+      "news_date": "2026-12-29",
+      "news_source": "live",
+      "puzzle_path": "outputs/final-2.json",
+      "persona_summary": {
+        "sports_fan": {
+          "words_solved": 2,
+          "gave_up": true,
+          "attempts": 5
+        },
+        "entertainment_fan": {
+          "words_solved": 1,
+          "gave_up": true,
+          "attempts": 5
+        },
+        "current_affairs_fan": {
+          "words_solved": 2,
+          "gave_up": true,
+          "attempts": 8
+        }
+      },
+      "strategy_hash": "e8dbf681d0ae"
+    },
+    {
+      "puzzle_id": "final-3",
+      "news_date": "2026-12-30",
+      "news_source": "live",
+      "puzzle_path": "outputs/final-3.json",
+      "persona_summary": {
+        "sports_fan": {
+          "words_solved": 6,
+          "gave_up": false,
+          "attempts": 8
+        },
+        "entertainment_fan": {
+          "words_solved": 0,
+          "gave_up": true,
+          "attempts": 4
+        },
+        "current_affairs_fan": {
+          "words_solved": 7,
+          "gave_up": false,
+          "attempts": 8
+        }
+      },
+      "strategy_hash": "e8dbf681d0ae"
+    }
+  ]
+}
